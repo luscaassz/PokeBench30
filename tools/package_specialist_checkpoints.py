@@ -43,6 +43,8 @@ def main():
     with zipfile.ZipFile(args.output, "x", compression=zipfile.ZIP_STORED) as out:
         for path, name, expected in entries:
             out.write(path, name)
+    with zipfile.ZipFile(args.output, "r") as out:
+        for _, name, expected in entries:
             with out.open(name) as f:
                 h = hashlib.sha256()
                 for chunk in iter(lambda: f.read(1024 * 1024), b""):
