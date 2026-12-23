@@ -33,6 +33,19 @@ Rows are training generations; columns are evaluation generations. The white-out
 - **27 frozen checkpoints**, each with 114,818 trainable policy parameters.
 - Three baseline opponents, both team orientations, and 90 generation-specific scenarios in each evaluation panel.
 
+## Pre-trained models
+
+All 27 trained specialist agents are available in the v1.0.0 release.
+
+[Download trained models](https://github.com/luscaassz/PokeBench30/releases/tag/v1.0.0)
+
+The archive includes the original frozen checkpoints and their
+corresponding training configurations, verified using SHA-256.
+
+Extract the archive into the repository root and follow the
+[reproducibility guide](docs/REPRODUCIBILITY.md) to evaluate
+the agents without retraining.
+
 ## Explore the project
 
 | Location | Purpose |
