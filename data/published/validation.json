@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "conditions": 9,
+  "battles": 14580,
+  "blocks": 810,
+  "models": 27,
+  "scenarios": 90,
+  "unique_team_fingerprints": 180,
+  "overlap_with_development_team_seeds": 0,
+  "overlap_with_development_team_fingerprints": 0,
+  "overlap_with_logged_training_battle_or_team_seeds": 0,
+  "exact_turn_records": 14580,
+  "mapping_warnings": 0,
+  "independently_reexecuted_battles": 0,
+  "checked_model_records": 27
+}

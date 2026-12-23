@@ -1,0 +1,83 @@
+{
+  "models": [
+    {
+      "label": "v2_shared_gen1",
+      "seed": 42,
+      "folder": "architecture_v1",
+      "run": "shared_gen1_seed42_20261213_162101_274546",
+      "config_sha256": "383b3623cbb01b2801c12728d1efdc7da550b6e0b82149b7616dcc524698f2aa",
+      "parameters": 114818,
+      "training_mapping": "11dde57c88cb3f7977e0242a6b81ec3da9e3031a1e8be6d453fdf0f4c930c69a",
+      "checkpoint_sha256": "9db7e89b8a18de9f31e5f20c37c59bb4c7bfc3473c6bc9644b3ee9798f817cc3"
+    },
+    {
+      "label": "v2_shared_gen1",
+      "seed": 43,
+      "folder": "architecture_v1",
+      "run": "shared_gen1_seed43_20261213_170716_670235",
+      "config_sha256": "7733575c01939de2f568c3ef187d39a8d46d4155cfe7540615a0f184c51a15fb",
+      "parameters": 114818,
+      "training_mapping": "11dde57c88cb3f7977e0242a6b81ec3da9e3031a1e8be6d453fdf0f4c930c69a",
+      "checkpoint_sha256": "c77906959dcf26a13481a299edb3223ef29d959f64a7862ba58e833a29a4e261"
+    },
+    {
+      "label": "v2_shared_gen1",
+      "seed": 44,
+      "folder": "architecture_v1",
+      "run": "shared_gen1_seed44_20261213_172749_099130",
+      "config_sha256": "91cbdb6eb3ba804043fe544277cecff89ac39adb13d125dbe9f3aff2e7de0f7d",
+      "parameters": 114818,
+      "training_mapping": "11dde57c88cb3f7977e0242a6b81ec3da9e3031a1e8be6d453fdf0f4c930c69a",
+      "checkpoint_sha256": "eb6d8f97bd57696af31d3500f21df34ae6bad5b2694c23990efd0990f627127f"
+    },
+    {
+      "label": "v2_shared_gen9",
+      "seed": 42,
+      "folder": "architecture_v1",
+      "run": "shared_gen9_seed42_20261213_163232_568571",
+      "config_sha256": "06f9c1455b45e85a6c62fc8ebdc2b7ff1b5216bedb2726b326dc52ea13f50f9c",
+      "parameters": 114818,
+      "training_mapping": "11dde57c88cb3f7977e0242a6b81ec3da9e3031a1e8be6d453fdf0f4c930c69a",
+      "checkpoint_sha256": "647edf8940a7f0b72cb5b58ede86d0c25f2616c7372d1d348270e7c576451c47"
+    },
+    {
+      "label": "v2_shared_gen9",
+      "seed": 43,
+      "folder": "architecture_v1",
+      "run": "shared_gen9_seed43_20261213_171732_282488",
+      "config_sha256": "f40f0097162bc62867bf93dcb2635130b307b722121428a06a2a263d767da6a1",
+      "parameters": 114818,
+      "training_mapping": "11dde57c88cb3f7977e0242a6b81ec3da9e3031a1e8be6d453fdf0f4c930c69a",
+      "checkpoint_sha256": "549b8baae9583cc34e9e01efc5dde6d6f9a9a9e1d5e0f52dc72bb2ba3a124c5e"
+    },
+    {
+      "label": "v2_shared_gen9",
+      "seed": 44,
+      "folder": "architecture_v1",
+      "run": "shared_gen9_seed44_20261213_173759_815644",
+      "config_sha256": "e26d95c9c3a8bafe5cebc28cc0273f281be83ea68c00f736bdc9b5b998fe38f9",
+      "parameters": 114818,
+      "training_mapping": "11dde57c88cb3f7977e0242a6b81ec3da9e3031a1e8be6d453fdf0f4c930c69a",
+      "checkpoint_sha256": "0e83a31ce9da3b698a06f4fffcd6205eef2eab3310fccb53f27d46a975f704c6"
+    }
+  ],
+  "versions": {
+    "torch": "2.15.0",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "sb3-contrib": "2.9.2",
+    "poke-env": "0.17.0",
+    "numpy": "2.4.6"
+  },
+  "expected_source_sha256": {
+    "environments/observation_encoder.py": "936348c3890b4736d88bd21c46f9eb47c1e6f4d0588f2bdbf8b614375c14cdcc",
+    "environments/observation_encoder_v1.py": "a413307103ce28de07b4cf520bf7099517aead0bc65a7b8db926e5f11a70a1e8",
+    "environments/action_space.py": "fe5269a7661fc66bd9ea7550d4a5b70980114b0dc689f4a13e412d5ca115eb3a",
+    "environments/universal_env.py": "a2d45be00a13681dfff8719e1419dae0b3af96d9ac377cc4bbbff2ca8619ae6d",
+    "agents/shared_action_policy.py": "dbdaf66b0a35d7015db1a5ece09cdf7590c36510fb80582754d0abd7d01958ae",
+    "agents/shared_action_network.py": "9c59eeb7a061d9569619a6a91645e1c15c7e029ecda8ed09d400176ccbac47ad",
+    "reproducibility/scenarios.py": "de0c2af9d5380c32bdda17bac4b2b6b27ea35a7a549f642637f49ad20f579be7",
+    "reproducibility/seed_bridge.py": "4e9b1be9396327e454c8cc92485181b1dbb710ac92a6d50f9f04bab0d2ed4f73",
+    "reproducibility/seeded_baselines.py": "9ae20d476e3183171ceb3c733119ae25762e773947c1be4e322b7c140f851ce8"
+  }
+}

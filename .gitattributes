@@ -1,0 +1,3 @@
+# Frozen experimental manifests verify exact bytes with SHA-256.
+# Do not normalize line endings (even when core.autocrlf=true).
+* -text

@@ -1,0 +1,10 @@
+run,training_seed,opponent,battles,seconds
+seed42_heuristic_91f26c38f60ac651,42,heuristic,1620,445.6089318006707
+seed42_max_power_f18a2ace66499ade,42,max_power,1620,432.04737850039965
+seed42_seeded_random_892d2cde70c254c7,42,seeded_random,1620,504.7800596996385
+seed43_heuristic_49a44c445eb24f06,43,heuristic,1620,467.91627150049317
+seed43_max_power_b54ab84555355520,43,max_power,1620,429.4963228999695
+seed43_seeded_random_c60897e22696b7e9,43,seeded_random,1620,505.4058780997875
+seed44_heuristic_7a4e9d1e81c492ec,44,heuristic,1620,468.9023860004381
+seed44_max_power_aa536e22f689d309,44,max_power,1620,449.53749219950987
+seed44_seeded_random_4fcc04cc202c63ee,44,seeded_random,1620,508.11892599987914

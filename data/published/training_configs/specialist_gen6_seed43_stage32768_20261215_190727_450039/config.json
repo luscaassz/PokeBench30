@@ -1,0 +1,196 @@
+{
+  "gen": 6,
+  "seed": 43,
+  "stage_steps": 32768,
+  "total_steps": 131072,
+  "training_master_seed": 2026121643,
+  "parameters": 114818,
+  "hyperparameters": {
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "n_steps": 2048,
+    "batch_size": 128,
+    "n_epochs": 10,
+    "ent_coef": 0.01,
+    "clip_range": 0.2,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "device": "cpu",
+    "seed": 43
+  },
+  "stage_probabilities": [
+    {
+      "random": 1.0,
+      "max_power": 0.0,
+      "heuristic": 0.0
+    },
+    {
+      "random": 0.0,
+      "max_power": 0.0,
+      "heuristic": 1.0
+    },
+    {
+      "random": 0.0,
+      "max_power": 0.0,
+      "heuristic": 1.0
+    },
+    {
+      "random": 0.0,
+      "max_power": 0.0,
+      "heuristic": 1.0
+    }
+  ],
+  "opponent_selection": "episode start; held until termination",
+  "team_orientation": "alternate by episode index",
+  "optimizer": "fresh; retained across stages",
+  "versions": {
+    "torch": "2.15.0",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "sb3-contrib": "2.9.2",
+    "poke-env": "0.17.0",
+    "numpy": "2.4.6"
+  },
+  "source_sha256": {
+    "environments/observation_encoder.py": "936348c3890b4736d88bd21c46f9eb47c1e6f4d0588f2bdbf8b614375c14cdcc",
+    "environments/observation_encoder_v1.py": "a413307103ce28de07b4cf520bf7099517aead0bc65a7b8db926e5f11a70a1e8",
+    "environments/action_space.py": "fe5269a7661fc66bd9ea7550d4a5b70980114b0dc689f4a13e412d5ca115eb3a",
+    "environments/universal_env.py": "a2d45be00a13681dfff8719e1419dae0b3af96d9ac377cc4bbbff2ca8619ae6d",
+    "agents/shared_action_policy.py": "dbdaf66b0a35d7015db1a5ece09cdf7590c36510fb80582754d0abd7d01958ae",
+    "agents/shared_action_network.py": "9c59eeb7a061d9569619a6a91645e1c15c7e029ecda8ed09d400176ccbac47ad",
+    "reproducibility/scenarios.py": "de0c2af9d5380c32bdda17bac4b2b6b27ea35a7a549f642637f49ad20f579be7",
+    "reproducibility/seed_bridge.py": "4e9b1be9396327e454c8cc92485181b1dbb710ac92a6d50f9f04bab0d2ed4f73",
+    "reproducibility/seeded_baselines.py": "9ae20d476e3183171ceb3c733119ae25762e773947c1be4e322b7c140f851ce8",
+    "curriculum_audit.py": "c8f006929d8489a5e3abaee13aeb90f9e14d3349b1e2337fb17def46061dc3e2",
+    "selfplay_audit_v2.py": "8f0e651dcb90c3b6fa8bdec455d29bf7d4230e68c69b3a901b1f01cdde3784e1",
+    "train_specialist.py": "93402d577ffd0ebaa0d09b01076167905b112f2eb15bdfabf895f10362f4d173",
+    "specialist_schedule.py": "d7e6e0b1690624a910a7a22dd7656fff247d90cd5fe1d07b9e29ef9e11c63274",
+    "specialist_source_manifest.json": "ac03ca4cfafe0562dcf0562408b42ba741451b24100632042252db18ddbe66d6",
+    "validate_specialist.py": "d854d7b0b463ff85fce8951c2bcb2ff2b5daa86af96686a1b0eb87d897043aed"
+  },
+  "status": "complete",
+  "snapshots": {
+    "initial_model": {
+      "sha256": "307b8194663c6b7da947fa729cc2cfba95393288d3312d868b5eca90ff15d991",
+      "additional_steps": 0
+    },
+    "stage_1": {
+      "sha256": "2c0964cb70d09ba149964f897ada9ae2b62bfc26a0c10c56c766937bdd221120",
+      "additional_steps": 32768
+    },
+    "stage_2": {
+      "sha256": "d0de1a1215fcd06fade0044539608bb7e1c58209fbab3a9fe68f0146238a3ea0",
+      "additional_steps": 65536
+    },
+    "stage_3": {
+      "sha256": "e40efddc259c4883f1ae3bd32e716fc04cdd990e05824b7d2396c49704bcae4f",
+      "additional_steps": 98304
+    },
+    "stage_4": {
+      "sha256": "cfdbc9e714cf8dcf2f50372a35eee69eb8144c6a9502f43141a245d005419b74",
+      "additional_steps": 131072
+    },
+    "final_model": {
+      "sha256": "cfdbc9e714cf8dcf2f50372a35eee69eb8144c6a9502f43141a245d005419b74",
+      "additional_steps": 131072
+    }
+  },
+  "audit_turn_policy": "exact_or_verified_terminal_tie_v2",
+  "elapsed_seconds": 1474.5365479999746,
+  "actual_steps": 131072,
+  "statistics": {
+    "transitions": 131072,
+    "completed_episodes": 4147,
+    "started_episodes": 4148,
+    "transitions_by_actual_stage": {
+      "1": {
+        "random": 32768,
+        "max_power": 0,
+        "heuristic": 0
+      },
+      "2": {
+        "random": 34,
+        "max_power": 0,
+        "heuristic": 32734
+      },
+      "3": {
+        "random": 0,
+        "max_power": 0,
+        "heuristic": 32768
+      },
+      "4": {
+        "random": 0,
+        "max_power": 0,
+        "heuristic": 32768
+      }
+    },
+    "transitions_by_episode_start_stage": {
+      "1": {
+        "random": 32802,
+        "max_power": 0,
+        "heuristic": 0
+      },
+      "2": {
+        "random": 0,
+        "max_power": 0,
+        "heuristic": 32749
+      },
+      "3": {
+        "random": 0,
+        "max_power": 0,
+        "heuristic": 32754
+      },
+      "4": {
+        "random": 0,
+        "max_power": 0,
+        "heuristic": 32767
+      }
+    },
+    "episodes_started": {
+      "1": {
+        "random": 757,
+        "max_power": 0,
+        "heuristic": 0
+      },
+      "2": {
+        "random": 0,
+        "max_power": 0,
+        "heuristic": 1123
+      },
+      "3": {
+        "random": 0,
+        "max_power": 0,
+        "heuristic": 1146
+      },
+      "4": {
+        "random": 0,
+        "max_power": 0,
+        "heuristic": 1122
+      }
+    },
+    "episodes_finished": {
+      "1": {
+        "random": 757,
+        "max_power": 0,
+        "heuristic": 0
+      },
+      "2": {
+        "random": 0,
+        "max_power": 0,
+        "heuristic": 1123
+      },
+      "3": {
+        "random": 0,
+        "max_power": 0,
+        "heuristic": 1146
+      },
+      "4": {
+        "random": 0,
+        "max_power": 0,
+        "heuristic": 1121
+      }
+    },
+    "unfinished_episode_steps": 16
+  }
+}

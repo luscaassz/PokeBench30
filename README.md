@@ -1,424 +1,82 @@
-# PokéBench30 v0.6.1 — Zero-Shot Transfer + Behavioral Telemetry
+# PokeBench30
 
-> **Hotfix 2 (fixed-pool aggregate):** corrige o último problema encontrado no smoke do Hotfix 1.
-> Os catálogos estruturais do fixed pool agora usam **exclusivamente** as linhas imutáveis
-> geradas dos arquivos `packed_fixed_team`; observações pós-batalha não podem mais
-> contaminar `fixed_pool_pokemon_catalog.csv` nem `fixed_pool_move_catalog.csv`.
->
-> O Hotfix 2 também mantém as três correções do Hotfix 1:
-> 1. catálogo amplo de Pokémon limitado a espécies-base canônicas por geração;
-> 2. resolução canônica de registros duplicados do manifest;
-> 3. boosts `SELF` classificados como `self_boost`.
->
-> **Nenhum modelo da v0.6.0 precisa ser retreinado.** Refazer somente o smoke/avaliação
-> v0.6.1 regenera os catálogos e resumos corretos.
+**Cross-generational generalization of reinforcement learning agents across Pokémon Generations I–IX.**
 
-Antes do smoke, valide o hotfix:
+PokeBench30 investigates a simple question: **can an agent trained on the battle mechanics of one Pokémon generation play competitively in other generations without further training?**
 
-```powershell
-python scripts\check_telemetry_hotfix.py
+This research benchmark uses local Pokémon Showdown random battles, a generation-independent observation and action interface, legal-action masking, paired scenarios, and auditable simulator seeds. It is a research project, not a competitive battle bot or an official Pokémon product.
+
+## Main findings
+
+| Metric | Development | Confirmatory |
+| --- | ---: | ---: |
+| Overall win rate | 78.51% | **79.44%** |
+| Same-generation (native) | 80.12% | 80.49% |
+| Cross-generation (zero-shot) | 78.31% | **79.31%** |
+| Against seeded random | 98.27% | 98.11% |
+| Against max-power baseline | 84.88% | 86.75% |
+| Against heuristic baseline | 52.39% | 53.48% |
+
+In the held-out confirmatory panel, a Gen I specialist won 79.44% of its battles in Gen IX, while a Gen IX specialist won 78.33% in Gen I (averaged over the three seeds and baseline opponents).
+
+The frozen agents retained substantial performance across unseen generations. The native-minus-zero-shot difference was just +1.18 percentage points in the confirmatory panel; an exploratory seed-and-scenario bootstrap interval was −1.20 to +3.47 pp. This supports descriptive transfer, **not statistical equivalence**. The heuristic opponent was much more challenging than the random baseline.
+
+![Development and confirmatory cross-generation win-rate matrices](docs/figures/panel_transfer_heatmaps.png)
+
+Rows are training generations; columns are evaluation generations. The white-outlined diagonal represents same-generation evaluation. All cells use the same balanced protocol within a panel.
+
+## Experimental scale
+
+- **27 specialist agents:** 9 training generations × 3 independent training seeds (42, 43, 44).
+- **3,538,944 training transitions:** 131,072 per agent, with 108,182 completed training episodes.
+- **29,160 primary evaluation battles:** 14,580 development and 14,580 held-out confirmatory battles.
+- **27 frozen checkpoints**, each with 114,818 trainable policy parameters.
+- Three baseline opponents, both team orientations, and 90 generation-specific scenarios in each evaluation panel.
+
+## Explore the project
+
+| Location | Purpose |
+| --- | --- |
+| [agents/](agents/) | Shared-action policies and networks, baseline agents |
+| [environments/](environments/) | Universal observation encoder and legal-action interface |
+| [reproducibility/](reproducibility/) | Seed generation, local Showdown integration, baseline policies |
+| [train_specialist.py](train_specialist.py) | Final specialist training protocol |
+| [evaluate_specialists.py](evaluate_specialists.py) | Frozen-checkpoint evaluation with paired blocks and resume support |
+| [analysis/confirmatory/](analysis/confirmatory/) | Analysis and archive-audit code |
+| [data/published/](data/published/) | Primary battle table, aggregate results, provenance and checksums |
+| [docs/](docs/) | Methods, results, reproducibility and release notes |
+
+Earlier pilot, architecture, encoder-ablation, curriculum and self-play scripts are retained for research provenance. The final confirmatory experiment evaluates the specialist agents, not all earlier variants. Earlier checkpoints, intermediate exports and local experiment archives are not part of this source tree.
+
+## Quick start: inspect the results
+
+No simulator or trained model is required to inspect the published tables or verify the source.
+
+```bash
+python tools/check_release.py
+python -m unittest test_specialist_offline test_specialist_eval_offline test_curriculum_offline test_curriculum_audit test_selfplay_audit_v2 test_selfplay_eval_offline
+python test_scenarios.py
 ```
 
-O checker agora exige, além das validações anteriores:
+To regenerate tables, bootstrap estimates and figures from the recorded primary outcomes, install NumPy, pandas and Matplotlib (the research versions are recorded in [requirements.txt](requirements.txt)), then run:
 
-```text
-Gen 1 fixed pool -> 120 Pokémon
-Gen 4 fixed pool -> 120 Pokémon
-Gen 9 fixed pool -> 120 Pokémon
-nenhuma chave duplicada generation+pair+side+team_slot
-nenhuma chave duplicada generation+pair+side+team_slot+move_slot
-nenhum team_slot 7-12 no catálogo estrutural agregado
-nenhuma linha battle_observation vazando para fixed_pool_*
+```bash
+python analysis/confirmatory/reproduce_tables.py
 ```
 
-A v0.6.1 mantém **exatamente os modelos treinados na v0.6.0**.
+Output is written to `results/public_analysis/`. This recomputes the statistics, not a simulator rerun or a new audit of raw battle logs.
 
-Não há novo treinamento, novo reward, nova arquitetura ou novo algoritmo.
+For installation, local server setup, training and evaluation, follow [Reproducibility](docs/REPRODUCIBILITY.md). For exact historical checkpoint replay, obtain the separately packaged, checksum-verified artifacts from the project maintainer; the model binaries are not embedded here.
 
-A nova pergunta é:
+## Research documentation
 
-> **O conhecimento aprendido em uma geração transfere para outra e, quando o comportamento muda, quais aspectos estratégicos mudam exatamente?**
+- [Experimental protocol and architecture](docs/EXPERIMENTS.md)
+- [Results, uncertainty and limitations](docs/RESULTS.md)
+- [Reproducibility and installation](docs/REPRODUCIBILITY.md)
+- [Release and artifact checklist](docs/RELEASING.md)
 
-## Experimento principal
+## Citation and attribution
 
-```text
-TREINO ↓ / TESTE →   Gen I   Gen IV   Gen IX
-Gen I                   ✓       ✓        ✓
-Gen IV                  ✓       ✓        ✓
-Gen IX                  ✓       ✓        ✓
-```
+See [CITATION.cff](CITATION.cff) for the software citation metadata. PokeBench30 depends on [Pokémon Showdown](https://github.com/smogon/pokemon-showdown), [poke-env](https://github.com/hsahovic/poke-env), Gymnasium, PyTorch, Stable-Baselines3 and SB3-Contrib. Pokémon names and trademarks belong to their respective owners. This project is independent and unaffiliated with Nintendo, Game Freak, Creatures or The Pokémon Company.
 
-Os 15 modelos finais de 900k da v0.6.0 são reutilizados sem fine-tuning.
-
-A diagonal também é reavaliada porque queremos que as nove células tenham a **mesma telemetria**.
-
-## Adversários
-
-Por padrão:
-
-```text
-MaxDamage
-TypeAware
-```
-
-Eles são os dois adversários principais porque a v0.6.0 mostrou espaço útil entre piso e teto.
-
-Para incluir também:
-
-```text
-Random
-SwitchAware
-```
-
-use `--all-opponents`.
-
-## Carga
-
-Estudo principal:
-
-```text
-9 train/eval cells
-× 5 seeds
-× 2 opponents
-× 10 pairs
-× 2 mirror legs
-× 3 repeats
-=
-5.400 battles
-```
-
-Com os quatro oponentes:
-
-```text
-10.800 battles
-```
-
-## Métrica de transferência
-
-Além do score absoluto, a v0.6.1 calcula:
-
-```text
-transfer gap(A → B)
-=
-score(model trained A, tested B)
--
-score(model trained B, tested B)
-```
-
-sempre pareando pela mesma seed.
-
-## Telemetria robusta
-
-A v0.6.1 separa quatro camadas:
-
-```text
-O QUE EXISTE NA GERAÇÃO (dex do poke-env)
-        ↓
-O QUE EXISTE NO POOL FIXO DO BENCHMARK
-        ↓
-O QUE ERA LEGAL NAQUELE TURNO
-        ↓
-O QUE O AGENTE ESCOLHEU
-```
-
-Isso evita interpretar frequência bruta como preferência.
-
-Para golpes, armazenamos:
-
-```text
-move id
-move type
-physical / special / status
-base power
-accuracy
-priority
-STAB
-type effectiveness
-```
-
-mais tags multi-label:
-
-```text
-damaging
-status
-self buff
-self debuff
-target buff
-target debuff
-any buff
-any debuff
-status infliction
-volatile status
-healing
-drain
-recoil
-hazard set / remove
-weather
-terrain
-priority
-protect-like
-pivot-like
-force switch
-```
-
-Um golpe pode possuir várias tags simultaneamente.
-
-Também são registrados todos os golpes **legais disponíveis** no momento da decisão.
-
-Assim conseguimos calcular:
-
-```text
-availability_rate
-selected_rate
-selection_given_available
-```
-
-para:
-
-```text
-um golpe específico
-um tipo de golpe
-physical/special/status
-buff/debuff
-hazards
-healing
-priority
-etc.
-```
-
-## Tipagem dos Pokémon
-
-A telemetria inclui:
-
-```text
-active Pokémon type 1 / type 2
-opponent active type 1 / type 2
-switch target type 1 / type 2
-```
-
-Além disso, o benchmark cria um catálogo deduplicado dos times fixos de cada geração.
-
-Isso permite comparar, por exemplo:
-
-```text
-Gen I tem mais Psychic no pool?
-Gen IX oferece mais tipos diferentes?
-O RL escolhe golpes Water porque prefere Water
-ou simplesmente porque Water aparece mais no pool?
-```
-
-## Catálogo estrutural da geração
-
-A v0.6.1 também lê diretamente `GenData.from_gen(...)` do poke-env e produz:
-
-```text
-generation_pokemon_dex_catalog.csv
-generation_move_dex_catalog.csv
-generation_dex_overview.csv
-generation_pokemon_dex_type_summary.csv
-generation_move_dex_type_summary.csv
-generation_move_dex_category_summary.csv
-generation_move_dex_feature_summary.csv
-```
-
-Isso permite testar perguntas como:
-
-```text
-A proporção de golpes damaging cresce com a geração?
-Há mais golpes de buff/debuff disponíveis nas gerações recentes?
-A diversidade de tipos dos Pokémon aumentou?
-Quais tipos de golpe existem com maior frequência em cada geração?
-```
-
-Essa camada descreve os dados por geração fornecidos pelo poke-env, independentemente do agente.
-
-## Catálogo do pool fixo
-
-A v0.6.1 gera:
-
-```text
-fixed_pool_pokemon_catalog.csv
-fixed_pool_move_catalog.csv
-fixed_pool_pokemon_type_summary.csv
-fixed_pool_move_type_summary.csv
-fixed_pool_move_category_summary.csv
-fixed_pool_move_feature_summary.csv
-fixed_pool_move_presence_summary.csv
-```
-
-Esses arquivos descrevem os **20 times congelados usados na avaliação de cada geração**.
-
-Eles não são apresentados como uma descrição completa do metagame inteiro da geração.
-
----
-
-# 1. Copie o fixed pool da v0.6.0
-
-A configuração dos 10 pares não mudou.
-
-Na pasta v0.6.1:
-
-```powershell
-Remove-Item ".\teams\fixed" -Recurse -Force -ErrorAction SilentlyContinue
-
-Copy-Item `
-  "C:\Users\lucas\OneDrive\Desktop\PokeBench_versions\PokeBench30_v0.6.0\teams\fixed" `
-  ".\teams\fixed" `
-  -Recurse
-```
-
-## 2. Descubra o diretório do estudo completo da v0.6.0
-
-Ele é o diretório que contém:
-
-```text
-study_manifest.json
-runs\gen1
-runs\gen4
-runs\gen9
-aggregate\generation_summary.csv
-```
-
-Exemplo:
-
-```text
-C:\Users\lucas\OneDrive\Desktop\PokeBench_versions\PokeBench30_v0.6.0\crossgen_results\crossgen_YYYYMMDD_HHMMSS
-```
-
-## 3. Checker
-
-```powershell
-python scripts\check_transfer_setup.py `
-  --source-study-dir "C:\...\crossgen_YYYYMMDD_HHMMSS"
-```
-
-Ele valida:
-
-```text
-UBR 1.2
-fixed pool
-Showdown provenance
-3 generations
-5 seeds
-15 final 900k models
-metadata de cada model
-```
-
-## 4. Showdown
-
-Em outro terminal:
-
-```powershell
-cd "C:\Users\lucas\OneDrive\Desktop\pokemon-showdown"
-node pokemon-showdown start --no-security
-```
-
-## 5. Smoke
-
-```powershell
-$env:MPLBACKEND="Agg"
-
-python run_transfer_telemetry.py `
-  --source-study-dir "C:\...\crossgen_YYYYMMDD_HHMMSS" `
-  --smoke
-```
-
-O smoke usa:
-
-```text
-seed 42
-3 × 3 transfer matrix
-MaxDamage apenas
-pair01–pair03
-1 repeat/leg
-```
-
-Ele existe apenas para validar cross-generation inference + telemetry.
-
-## 6. Estudo principal
-
-```powershell
-$env:MPLBACKEND="Agg"
-
-python run_transfer_telemetry.py `
-  --source-study-dir "C:\...\crossgen_YYYYMMDD_HHMMSS"
-```
-
-Para os quatro oponentes:
-
-```powershell
-python run_transfer_telemetry.py `
-  --source-study-dir "C:\...\crossgen_YYYYMMDD_HHMMSS" `
-  --all-opponents
-```
-
-## Resume
-
-```powershell
-python run_transfer_telemetry.py `
-  --source-study-dir "C:\...\crossgen_YYYYMMDD_HHMMSS" `
-  --study-dir ".\transfer_results\transfer_YYYYMMDD_HHMMSS"
-```
-
-Avaliações completas já existentes são reutilizadas.
-
----
-
-# Principais resultados
-
-```text
-transfer_results\transfer_...\aggregate\
-```
-
-## Transferência
-
-```text
-transfer_scores_by_seed.csv
-transfer_matrix_summary.csv
-transfer_gap_by_seed.csv
-transfer_gap_summary.csv
-zero_shot_generalization_summary.csv
-figures\transfer_heatmap_*.png
-figures\transfer_gap_heatmap_*.png
-```
-
-## Telemetria
-
-```text
-aggregate\telemetry\
-    behavior_by_seed.csv
-    behavior_summary.csv
-    move_by_seed.csv
-    move_summary.csv
-    move_type_by_seed.csv
-    move_type_summary.csv
-    move_category_summary.csv
-    move_feature_summary.csv
-    pokemon_type_summary.csv
-    generation_dex_overview.csv
-    generation_move_dex_catalog.csv
-    generation_pokemon_dex_catalog.csv
-    generation_move_dex_feature_summary.csv
-    fixed_pool_pokemon_catalog.csv
-    fixed_pool_move_catalog.csv
-    fixed_pool_pokemon_type_summary.csv
-    fixed_pool_move_type_summary.csv
-    fixed_pool_move_category_summary.csv
-    fixed_pool_move_feature_summary.csv
-    fixed_pool_move_presence_summary.csv
-```
-
-Cada avaliação individual ainda preserva:
-
-```text
-actions.csv
-telemetry_move_opportunities.csv.gz
-```
-
-para análises posteriores sem precisar repetir batalhas.
-
-Mais detalhes:
-
-- `docs/TRANSFER_TELEMETRY_v0.6.1.md`
-- `docs/LITERATURE_PROTOCOL_v0.6.md`
-- `docs/CROSS_GENERATION_DESIGN_v0.6.md`
+The repository does not bundle the Showdown simulator, proprietary game assets, or a license on behalf of third-party projects. See [release notes](docs/RELEASING.md) for outstanding licensing and artifact-publication decisions.

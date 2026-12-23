@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository using the metadata below."
+title: "PokeBench30: Cross-Generational Generalization of Reinforcement Learning Agents"
+type: software
+authors:
+  - family-names: Souza
+    given-names: Lucas V.
+repository-code: "https://github.com/luscaassz/PokeBench30"
+keywords:
+  - reinforcement learning
+  - zero-shot transfer
+  - game AI
+  - reproducible benchmarking
+  - Pokemon

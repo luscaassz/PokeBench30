@@ -1,0 +1,23 @@
+{
+  "versions": {
+    "torch": "2.15.0",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "sb3-contrib": "2.9.2",
+    "poke-env": "0.17.0",
+    "numpy": "2.4.6"
+  },
+  "expected_source_sha256": {
+    "environments/observation_encoder.py": "936348c3890b4736d88bd21c46f9eb47c1e6f4d0588f2bdbf8b614375c14cdcc",
+    "environments/observation_encoder_v1.py": "a413307103ce28de07b4cf520bf7099517aead0bc65a7b8db926e5f11a70a1e8",
+    "environments/action_space.py": "fe5269a7661fc66bd9ea7550d4a5b70980114b0dc689f4a13e412d5ca115eb3a",
+    "environments/universal_env.py": "a2d45be00a13681dfff8719e1419dae0b3af96d9ac377cc4bbbff2ca8619ae6d",
+    "agents/shared_action_policy.py": "dbdaf66b0a35d7015db1a5ece09cdf7590c36510fb80582754d0abd7d01958ae",
+    "agents/shared_action_network.py": "9c59eeb7a061d9569619a6a91645e1c15c7e029ecda8ed09d400176ccbac47ad",
+    "reproducibility/scenarios.py": "de0c2af9d5380c32bdda17bac4b2b6b27ea35a7a549f642637f49ad20f579be7",
+    "reproducibility/seed_bridge.py": "4e9b1be9396327e454c8cc92485181b1dbb710ac92a6d50f9f04bab0d2ed4f73",
+    "reproducibility/seeded_baselines.py": "9ae20d476e3183171ceb3c733119ae25762e773947c1be4e322b7c140f851ce8",
+    "curriculum_audit.py": "c8f006929d8489a5e3abaee13aeb90f9e14d3349b1e2337fb17def46061dc3e2",
+    "selfplay_audit_v2.py": "8f0e651dcb90c3b6fa8bdec455d29bf7d4230e68c69b3a901b1f01cdde3784e1"
+  }
+}

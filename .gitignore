@@ -1,4 +1,20 @@
-# Python
+# Local experiment artifacts (publish verified summaries under data/published)
+/results/
+/checkpoints/
+/archive/
+/data/raw/
+/data/processed/
+/artifacts/
+*.zip
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.log
+*.tmp
+*.tensorboard
+events.out.tfevents.*
+# Local Python environments and caches
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -6,25 +22,11 @@ __pycache__/
 .ruff_cache/
 .venv/
 venv/
-
-# IDE / OS
+.env
+.env.*
+!.env.example
+# OS/editor files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-
-# PokÃ©Bench30 runtime outputs
-crossgen_results/
-transfer_results/
-**/tensorboard/
-
-# Large trained checkpoints / model outputs
-**/checkpoints/
-*.pt
-*.pth
-*.ckpt
-*.onnx
-
-# Temporary files
-*.log
-*.tmp

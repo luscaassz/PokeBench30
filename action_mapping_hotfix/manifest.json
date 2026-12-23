@@ -1,0 +1,14 @@
+{
+  "action_space.py": {
+    "original_normalized_sha256": "e4623e18c66fc596605b06685c1ceb11ad7568a408ece744eac33de585b45751",
+    "patched_normalized_sha256": "fe5269a7661fc66bd9ea7550d4a5b70980114b0dc689f4a13e412d5ca115eb3a"
+  },
+  "universal_env.py": {
+    "original_normalized_sha256": "a2dd27abb5814d9cb2d64993ac9ca2a92fee62e1bffe77ad4eac62c502175afc",
+    "patched_normalized_sha256": "a2d45be00a13681dfff8719e1419dae0b3af96d9ac377cc4bbbff2ca8619ae6d"
+  },
+  "universal_env_v3.py": {
+    "original_normalized_sha256": "1c9a867aa51ea3477671f20f12e05241ca323ce67fb85ebfd6ba25613adda8f5",
+    "patched_normalized_sha256": "4821efdcefa952e875d24ae437b87a30469fb3b167f54c7952dc6e5e79f1fa76"
+  }
+}

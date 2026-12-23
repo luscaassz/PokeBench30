@@ -1,0 +1,80 @@
+[
+  {
+    "label": "heuristic_final_gen1",
+    "seed": 42,
+    "folder": "curriculum_v1",
+    "run": "heuristic_gen1_seed42_stage32768_20261214_010714_870583",
+    "config_sha256": "a427f32c0b466e2c91016743fd26c2e299d0c8828627bbe95dd338663c4bd030",
+    "checkpoint_sha256": "b4a952a38edf729eac2f15402ded34f063cb0abc54a9adab51c851ec4914329f",
+    "snapshot": "final_model",
+    "model_timesteps": 98304,
+    "additional_steps": 98304,
+    "parameters": 114818,
+    "path": "checkpoints/curriculum_v1/heuristic_gen1_seed42_stage32768_20261214_010714_870583/final_model.zip"
+  },
+  {
+    "label": "heuristic_final_gen9",
+    "seed": 42,
+    "folder": "curriculum_v1",
+    "run": "heuristic_gen9_seed42_stage32768_20261214_022904_877837",
+    "config_sha256": "fafc60cecb00e3a99bb15e0d6ea63e962f58537f75ca6fc376b1b7538e61ca8d",
+    "checkpoint_sha256": "5f4c36cef2fa77240370a97134e4f66df63e3043fff2823a724b079a49ef7121",
+    "snapshot": "final_model",
+    "model_timesteps": 98304,
+    "additional_steps": 98304,
+    "parameters": 114818,
+    "path": "checkpoints/curriculum_v1/heuristic_gen9_seed42_stage32768_20261214_022904_877837/final_model.zip"
+  },
+  {
+    "label": "heuristic_final_gen1",
+    "seed": 43,
+    "folder": "curriculum_v1",
+    "run": "heuristic_gen1_seed43_stage32768_20261214_035813_364513",
+    "config_sha256": "5c07676f22b64ed9e6945f951a11d32fd9c3e2c4a98021170cfb9d1a6abab374",
+    "checkpoint_sha256": "a70fc26101adc78de3f9386f2260627b7acd59fc395264d42a288910706ee099",
+    "snapshot": "final_model",
+    "model_timesteps": 98304,
+    "additional_steps": 98304,
+    "parameters": 114818,
+    "path": "checkpoints/curriculum_v1/heuristic_gen1_seed43_stage32768_20261214_035813_364513/final_model.zip"
+  },
+  {
+    "label": "heuristic_final_gen9",
+    "seed": 43,
+    "folder": "curriculum_v1",
+    "run": "heuristic_gen9_seed43_stage32768_20261214_052205_200765",
+    "config_sha256": "558127ddb9b8090ad65ff08b16156be84b7152eaabde2a672ae9c986ccc01227",
+    "checkpoint_sha256": "cd35a77032437a5a0f8ad51c55e3af1fb33066d5ff1c8779b5139333e134ce17",
+    "snapshot": "final_model",
+    "model_timesteps": 98304,
+    "additional_steps": 98304,
+    "parameters": 114818,
+    "path": "checkpoints/curriculum_v1/heuristic_gen9_seed43_stage32768_20261214_052205_200765/final_model.zip"
+  },
+  {
+    "label": "heuristic_final_gen1",
+    "seed": 44,
+    "folder": "curriculum_v1",
+    "run": "heuristic_gen1_seed44_stage32768_20261214_064943_221358",
+    "config_sha256": "b86f5b287661c665afb99625bdcac928f5629798d22c54a210ab8aad72b12c88",
+    "checkpoint_sha256": "741d28a9b99d022924b4691bf7d1fa19bb971e69319fb3a22f1e25da4f6d5b09",
+    "snapshot": "final_model",
+    "model_timesteps": 98304,
+    "additional_steps": 98304,
+    "parameters": 114818,
+    "path": "checkpoints/curriculum_v1/heuristic_gen1_seed44_stage32768_20261214_064943_221358/final_model.zip"
+  },
+  {
+    "label": "heuristic_final_gen9",
+    "seed": 44,
+    "folder": "curriculum_v1",
+    "run": "heuristic_gen9_seed44_stage32768_20261214_085500_554452",
+    "config_sha256": "8dae9122b55c083f91fe8b133f1a83761c4a35d2963c41abcae3da81227c9357",
+    "checkpoint_sha256": "d0f116705ba8ae6c9933d97ca6fcd8d59fc14f482cc01641610deb087d8c21b6",
+    "snapshot": "final_model",
+    "model_timesteps": 98304,
+    "additional_steps": 98304,
+    "parameters": 114818,
+    "path": "checkpoints/curriculum_v1/heuristic_gen9_seed44_stage32768_20261214_085500_554452/final_model.zip"
+  }
+]

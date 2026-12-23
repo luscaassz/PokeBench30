@@ -1,0 +1,1443 @@
+{
+  "versions": {
+    "torch": "2.15.0",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "sb3-contrib": "2.9.2",
+    "poke-env": "0.17.0",
+    "numpy": "2.4.6"
+  },
+  "expected_source_sha256": {
+    "environments/observation_encoder.py": "936348c3890b4736d88bd21c46f9eb47c1e6f4d0588f2bdbf8b614375c14cdcc",
+    "environments/observation_encoder_v1.py": "a413307103ce28de07b4cf520bf7099517aead0bc65a7b8db926e5f11a70a1e8",
+    "environments/action_space.py": "fe5269a7661fc66bd9ea7550d4a5b70980114b0dc689f4a13e412d5ca115eb3a",
+    "environments/universal_env.py": "a2d45be00a13681dfff8719e1419dae0b3af96d9ac377cc4bbbff2ca8619ae6d",
+    "agents/shared_action_policy.py": "dbdaf66b0a35d7015db1a5ece09cdf7590c36510fb80582754d0abd7d01958ae",
+    "agents/shared_action_network.py": "9c59eeb7a061d9569619a6a91645e1c15c7e029ecda8ed09d400176ccbac47ad",
+    "reproducibility/scenarios.py": "de0c2af9d5380c32bdda17bac4b2b6b27ea35a7a549f642637f49ad20f579be7",
+    "reproducibility/seed_bridge.py": "4e9b1be9396327e454c8cc92485181b1dbb710ac92a6d50f9f04bab0d2ed4f73",
+    "reproducibility/seeded_baselines.py": "9ae20d476e3183171ceb3c733119ae25762e773947c1be4e322b7c140f851ce8",
+    "curriculum_audit.py": "c8f006929d8489a5e3abaee13aeb90f9e14d3349b1e2337fb17def46061dc3e2",
+    "selfplay_audit_v2.py": "8f0e651dcb90c3b6fa8bdec455d29bf7d4230e68c69b3a901b1f01cdde3784e1",
+    "train_specialist.py": "93402d577ffd0ebaa0d09b01076167905b112f2eb15bdfabf895f10362f4d173",
+    "specialist_schedule.py": "d7e6e0b1690624a910a7a22dd7656fff247d90cd5fe1d07b9e29ef9e11c63274",
+    "specialist_source_manifest.json": "ac03ca4cfafe0562dcf0562408b42ba741451b24100632042252db18ddbe66d6",
+    "validate_specialist.py": "d854d7b0b463ff85fce8951c2bcb2ff2b5daa86af96686a1b0eb87d897043aed",
+    "evaluate_selfplay.py": "0f775ea4dd23a6aa4c5c5ca8c225e9dacfe762d9184e53ad480a5c75ab5a9fc6",
+    "selfplay_paired_eval.py": "7807e142f28bb3b4c501bcf7aef29c5afb24f3d27e4d9cf30d8f06ce7a0db256"
+  },
+  "models": [
+    {
+      "seed": 42,
+      "label": "specialist_final_gen1",
+      "folder": "specialists_v1",
+      "run": "specialist_gen1_seed42_stage32768_20261215_132229_785766",
+      "snapshot": "final_model",
+      "config_sha256": "9e7199df1adcc424c617da68b088e063c258a3bdf3e9b0be7f40bcb040a67158",
+      "checkpoint_sha256": "dc67b553946120d9c1814d55c36119ca6550ae58c133c3fd69f33b5cc16123a9",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 43,
+      "label": "specialist_final_gen1",
+      "folder": "specialists_v1",
+      "run": "specialist_gen1_seed43_stage32768_20261215_170644_484649",
+      "snapshot": "final_model",
+      "config_sha256": "07f3827e50bab951131c61b2339cbba2cd79a5cfb11af4549b25516f3ff5b2d0",
+      "checkpoint_sha256": "fcce10cadee2326e4d81954c18b7f9f170ca578acd5594bd20493d44c06bd16f",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 44,
+      "label": "specialist_final_gen1",
+      "folder": "specialists_v1",
+      "run": "specialist_gen1_seed44_stage32768_20261215_204927_398727",
+      "snapshot": "final_model",
+      "config_sha256": "495c2b43653c16dd281eee211bcb6656215401331b9be339ab066f2c278c15cf",
+      "checkpoint_sha256": "4dc73f5686f0410c8db8814726014db30afc7a54d318e14afebd7fafd4ad0cb8",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 42,
+      "label": "specialist_final_gen2",
+      "folder": "specialists_v1",
+      "run": "specialist_gen2_seed42_stage32768_20261215_134732_915307",
+      "snapshot": "final_model",
+      "config_sha256": "514837a8825cca93c3d7535bcfcbdcc08e7693cf04d4b3af2c1c36a83139a4b2",
+      "checkpoint_sha256": "9204d5323c84145067b0e82f73f457429e627d900f12d593259215fe263f18aa",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 43,
+      "label": "specialist_final_gen2",
+      "folder": "specialists_v1",
+      "run": "specialist_gen2_seed43_stage32768_20261215_173007_609690",
+      "snapshot": "final_model",
+      "config_sha256": "b4c1c36f382b63d8de346ba5de591cf2ecc02492398900beecf7cc3497cf58a6",
+      "checkpoint_sha256": "3095aa81bd2023019b7658d4fca79eb2d92df0a3b1311d6175fa5e2fcb0c77dc",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 44,
+      "label": "specialist_final_gen2",
+      "folder": "specialists_v1",
+      "run": "specialist_gen2_seed44_stage32768_20261215_211300_445576",
+      "snapshot": "final_model",
+      "config_sha256": "cb1435997c63f4c82d63c72e9ea5657e62682f8c52d022b3f7e749a01f06381f",
+      "checkpoint_sha256": "02da8c2c558cb07bb4b7c6492c0267f333e49e4535f8857aae0c33d955817898",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 42,
+      "label": "specialist_final_gen3",
+      "folder": "specialists_v1",
+      "run": "specialist_gen3_seed42_stage32768_20261215_141120_991258",
+      "snapshot": "final_model",
+      "config_sha256": "db81b7ed57527c4972faa0dfc078806a5bbd606488a2cdcb630668d4185c6d8c",
+      "checkpoint_sha256": "4b3fb2ac431f41add15b749432404ab03d12232073fb7b4e6dea4f0c766a2238",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 43,
+      "label": "specialist_final_gen3",
+      "folder": "specialists_v1",
+      "run": "specialist_gen3_seed43_stage32768_20261215_175401_353874",
+      "snapshot": "final_model",
+      "config_sha256": "477455ceb35efc4f8ca82c2737043efe270ce015919b99024583f2c75e82de8f",
+      "checkpoint_sha256": "b267de5babac8a10828dc5b09dc615df74861238f4adb3fdcfe68a1617b7896e",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 44,
+      "label": "specialist_final_gen3",
+      "folder": "specialists_v1",
+      "run": "specialist_gen3_seed44_stage32768_20261215_213710_175214",
+      "snapshot": "final_model",
+      "config_sha256": "3b27d515f0221bad73b8d7c67c31829a9fa0f2cd87389872c3f18f19fd4bdccd",
+      "checkpoint_sha256": "4524f0e9d02bd514f073c1b0bded565545d9686cad7a7bb3b456d1b88a90a613",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 42,
+      "label": "specialist_final_gen4",
+      "folder": "specialists_v1",
+      "run": "specialist_gen4_seed42_stage32768_20261215_143554_859093",
+      "snapshot": "final_model",
+      "config_sha256": "63979b0b80086148c61970b3cea06174ffb8dc041988b3e3a8b0f647078b827a",
+      "checkpoint_sha256": "72acee945749f9d825fa7eed239c845937165d17a82d515cce8c9006367749e7",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 43,
+      "label": "specialist_final_gen4",
+      "folder": "specialists_v1",
+      "run": "specialist_gen4_seed43_stage32768_20261215_181845_893955",
+      "snapshot": "final_model",
+      "config_sha256": "a33946be242578397b5d0fe45aaee361755670e99408bc37b4d4ee5e0c229c1d",
+      "checkpoint_sha256": "368d6193edd7a0b92217d878dce0ad5b64fc60c806bf70c8b1f2553234435ab8",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 44,
+      "label": "specialist_final_gen4",
+      "folder": "specialists_v1",
+      "run": "specialist_gen4_seed44_stage32768_20261215_220228_083266",
+      "snapshot": "final_model",
+      "config_sha256": "2003f28465cb75da9746283527adb423735ff0ef588e987bd5f5dcc41f9caf63",
+      "checkpoint_sha256": "6e0b1e691c0aa3ff284c206a0b06172d7867e4932656a43e7a44b695088124d0",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 42,
+      "label": "specialist_final_gen5",
+      "folder": "specialists_v1",
+      "run": "specialist_gen5_seed42_stage32768_20261215_150019_321829",
+      "snapshot": "final_model",
+      "config_sha256": "f9bc3f6387e0e34b1fcd54cc0e54978ea5202da5113d3181c2486ba8e979722b",
+      "checkpoint_sha256": "ffc356d717e96c2b6b47310a84659a5fb13152a2ac11882791f358e78d1c0165",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 43,
+      "label": "specialist_final_gen5",
+      "folder": "specialists_v1",
+      "run": "specialist_gen5_seed43_stage32768_20261215_184312_567668",
+      "snapshot": "final_model",
+      "config_sha256": "9dda19c741583e317df05e99d54fc5722a23a8f6692ac52c4ef0c235c9095bda",
+      "checkpoint_sha256": "84135af268b34b5000ae45756271286d5c8f73516d5bd69ce3aa1ee2cf7a4e4d",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 44,
+      "label": "specialist_final_gen5",
+      "folder": "specialists_v1",
+      "run": "specialist_gen5_seed44_stage32768_20261215_222741_599504",
+      "snapshot": "final_model",
+      "config_sha256": "1b7679155182925855c7ee3a66d1d366860f7e165639624b9efce8af798705d2",
+      "checkpoint_sha256": "e110545b4a19424b47851a1093dbc930f9c39f03bf8444bbc8434e2aa6cafa07",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 42,
+      "label": "specialist_final_gen6",
+      "folder": "specialists_v1",
+      "run": "specialist_gen6_seed42_stage32768_20261215_152450_005564",
+      "snapshot": "final_model",
+      "config_sha256": "c8913cdaca852bfc8716506b8f789ddf16c466acb8b015f8f51afd59b8225fa4",
+      "checkpoint_sha256": "2d0d68412c7b346a8de8cf396959762b1d90adc18f6b0f3dd8362a60c31799e8",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 43,
+      "label": "specialist_final_gen6",
+      "folder": "specialists_v1",
+      "run": "specialist_gen6_seed43_stage32768_20261215_190727_450039",
+      "snapshot": "final_model",
+      "config_sha256": "910d95fe864ca4401e0067f93198e5da28d76bd65d7fcc5b1e94f79221a6eefb",
+      "checkpoint_sha256": "cfdbc9e714cf8dcf2f50372a35eee69eb8144c6a9502f43141a245d005419b74",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 44,
+      "label": "specialist_final_gen6",
+      "folder": "specialists_v1",
+      "run": "specialist_gen6_seed44_stage32768_20261215_225200_140416",
+      "snapshot": "final_model",
+      "config_sha256": "3e10c9433edfdef6b100ee7a46758eb62d53a3cd00392823c90f78172879668d",
+      "checkpoint_sha256": "b0b69f0dfa1e6a783ac7bd88fdcc8726faa2bca81af271c2f1f82ad8cbc53acb",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 42,
+      "label": "specialist_final_gen7",
+      "folder": "specialists_v1",
+      "run": "specialist_gen7_seed42_stage32768_20261215_155005_777028",
+      "snapshot": "final_model",
+      "config_sha256": "381c2f1b2de04cab8f7b99df6bfefb0997e5db6907457a7aac2a67985590882d",
+      "checkpoint_sha256": "fbe98d7e2b310c53f2c301c556177bbd6457aa9b8a2ca38548137450416c4ae6",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 43,
+      "label": "specialist_final_gen7",
+      "folder": "specialists_v1",
+      "run": "specialist_gen7_seed43_stage32768_20261215_193208_226096",
+      "snapshot": "final_model",
+      "config_sha256": "25df2ff9e6c80f0389ef08dd9598c1a5d63e26222dbccd66dfe8c5f05baf08fb",
+      "checkpoint_sha256": "2d641b9a6c641f7e0850220281ed4a5e064f221ca7dc42f03332bf3365a277a6",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 44,
+      "label": "specialist_final_gen7",
+      "folder": "specialists_v1",
+      "run": "specialist_gen7_seed44_stage32768_20261215_231647_817380",
+      "snapshot": "final_model",
+      "config_sha256": "030a1170523241a789b70c9b67fb39a0a678ba01dbb5c9164555e100e83a1009",
+      "checkpoint_sha256": "38c9304dc8e6d3056805e50e0a723578c1bdafaa718c568469bfc5da9bd18231",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 42,
+      "label": "specialist_final_gen8",
+      "folder": "specialists_v1",
+      "run": "specialist_gen8_seed42_stage32768_20261215_161521_102163",
+      "snapshot": "final_model",
+      "config_sha256": "21a6435569bd4e2c3226ac4e205145e04f1dd0615c35f1c5fe80e522cbc2cc1b",
+      "checkpoint_sha256": "6feaf986aa9e3ee62633a307488f9708279a9fe44744d6d632a82ddf3217c792",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 43,
+      "label": "specialist_final_gen8",
+      "folder": "specialists_v1",
+      "run": "specialist_gen8_seed43_stage32768_20261215_195709_937263",
+      "snapshot": "final_model",
+      "config_sha256": "eb63737b36ec39282d174130b719c126b7a0b020cd501cac4d6a296c56aac82f",
+      "checkpoint_sha256": "1921707f269dd8c189def82777fbd20405a780e0933f141c1792fadda5c13134",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 44,
+      "label": "specialist_final_gen8",
+      "folder": "specialists_v1",
+      "run": "specialist_gen8_seed44_stage32768_20261215_234133_199636",
+      "snapshot": "final_model",
+      "config_sha256": "7e905d272cafa35b55c18c252e5af231577cb1d8fa8a21c54807d5b7d72665c5",
+      "checkpoint_sha256": "0039482df52f8f4946f6fab4b08398ee665480c20d63305249e547cc476fa779",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 42,
+      "label": "specialist_final_gen9",
+      "folder": "specialists_v1",
+      "run": "specialist_gen9_seed42_stage32768_20261215_164104_353286",
+      "snapshot": "final_model",
+      "config_sha256": "6eab381afb5cb9feb03409c0568ad3c63d23f36982e2dc78b841fbb798012ff7",
+      "checkpoint_sha256": "c79444eba891f07a5255b07a08b036c2e7dfdafc88b326d485d248c6c4d6c024",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 43,
+      "label": "specialist_final_gen9",
+      "folder": "specialists_v1",
+      "run": "specialist_gen9_seed43_stage32768_20261215_202305_812100",
+      "snapshot": "final_model",
+      "config_sha256": "f84df39c425a7e7a6f84953c50edbb7bb17b65ef98c22d95e55b901fa676e5ab",
+      "checkpoint_sha256": "a376fd825065a5f55336a167be4eee0cd6a101df611f6fcd66d718675f9943cd",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    },
+    {
+      "seed": 44,
+      "label": "specialist_final_gen9",
+      "folder": "specialists_v1",
+      "run": "specialist_gen9_seed44_stage32768_20261216_000714_933253",
+      "snapshot": "final_model",
+      "config_sha256": "96105789d1dfd4d7997e662f111a230735def4a989b072cadda2ae2c7f6a236b",
+      "checkpoint_sha256": "6d4242b152c100bd0772d12e4838403d68e486f6ebb7be4839acf63a59207280",
+      "model_timesteps": 131072,
+      "additional_steps": 131072,
+      "parameters": 114818
+    }
+  ],
+  "reference": {
+    "master_seed": 20261215,
+    "start_index": 30,
+    "scenarios": 10,
+    "source": "prior selfplay final baseline evaluation (16200 battles)",
+    "blocks": {
+      "1:30": {
+        "teams": {
+          "sodium,0c6cbdaec572b96d864695ef3f075c61": "e925792bada254e01c4f1609dd67aa49c1ede3731a0496039748eb67f7def8d1",
+          "sodium,0c6af6f47f1e7703f6ccf1725538e069": "6e615efbfcd03b551d5cfc498a4d92d4fac70586f8001f471ce8c24411c496d9"
+        },
+        "scenario": {
+          "scenario_id": "gen1_000030",
+          "battle_seed": "sodium,301902c4e6d370965bc1a177308efaca",
+          "policy_seed": "394296869",
+          "opponent_seed": "618336899"
+        }
+      },
+      "1:31": {
+        "teams": {
+          "sodium,a676e445ae0b94bf69a6e0d1632d679f": "5d015bfa0341db712044c164e06363ecfdb3fe22d668732ad0f311ae79e08d70",
+          "sodium,49764c1ab1a7814e2018153311a5e373": "1c40bfe0716764e0b2892d9e0b4022cb49c80a77ad24b8ece1ffaba064d9d08d"
+        },
+        "scenario": {
+          "scenario_id": "gen1_000031",
+          "battle_seed": "sodium,82625ded45b58593254b8b32f356fb11",
+          "policy_seed": "646345165",
+          "opponent_seed": "1221800743"
+        }
+      },
+      "1:32": {
+        "teams": {
+          "sodium,9c4025383aaf78448ddce6a19411bdf0": "e522cee7acff442a98d351243e412cbc3ec29ac31e60fa72f5a7942e6a4092fd",
+          "sodium,b758c982ce52269843bcae5e2775ce3b": "dc72a95f662ed5946bde42d3da82df55630f034ebdd8e4ac93e7ddb3a81cf1bf"
+        },
+        "scenario": {
+          "scenario_id": "gen1_000032",
+          "battle_seed": "sodium,74d1d98518466b1d14803193b34c17ef",
+          "policy_seed": "2683987649",
+          "opponent_seed": "3571240086"
+        }
+      },
+      "1:33": {
+        "teams": {
+          "sodium,793f14e56669a529c98a2651fb4fa199": "b2d07394bbc9463937aaac16d2b40a000dc8cdca51969c301c81c66f7b99cc6e",
+          "sodium,6e7b4fc3058ce1b0518ebaad8a86a7ef": "ae600f91c511b39ee5071c5937c103c7f863e4fb506e63245ea0c6289bc9bddd"
+        },
+        "scenario": {
+          "scenario_id": "gen1_000033",
+          "battle_seed": "sodium,14b93a6279a3481907199d3cfa639861",
+          "policy_seed": "2796343475",
+          "opponent_seed": "4247082591"
+        }
+      },
+      "1:34": {
+        "teams": {
+          "sodium,64fe3692683a945b4e1f27763bb452b2": "aac2ab31b68f1fb8d6374f182ebbaf8fdb11ffd0f7ffaf6a3ef4dfae4b475bfb",
+          "sodium,18d1cb764284cc6d0a3a984618a551f3": "9ca95a87e6de38e130f1bc32fd9b94fd05b2600831fa014c6bcd5f385f034831"
+        },
+        "scenario": {
+          "scenario_id": "gen1_000034",
+          "battle_seed": "sodium,700c26903e366f9e17c53364f19b95c4",
+          "policy_seed": "1582075575",
+          "opponent_seed": "2174268479"
+        }
+      },
+      "1:35": {
+        "teams": {
+          "sodium,067a7b776b4237f7a0c3337e8d5ae607": "8450e828dcd48bfdf9c6a64ad8f2af8d0d6d317d929d13c36d0ada3819e8c86b",
+          "sodium,384ad2c62668dc4b7465dc5cda52da77": "60cf4dd8f49a5abcfe24002d10811d5460742374448eff74db679a7fef71ea20"
+        },
+        "scenario": {
+          "scenario_id": "gen1_000035",
+          "battle_seed": "sodium,fc78a29404217bc518fd44921c1c21e5",
+          "policy_seed": "3740198492",
+          "opponent_seed": "2415583452"
+        }
+      },
+      "1:36": {
+        "teams": {
+          "sodium,bd43351153f949884ee69d5101187a28": "f87a41c188af905af39f0f4fb1c16e80a87e970cec9b4db724b14803500285d9",
+          "sodium,4ad82f16cd5cc0906e7fae4bc42ba7c3": "cf7a0a10b17c1029aa3e9d009b3bcf2f28780bb25833ab44edc827eb40e8456c"
+        },
+        "scenario": {
+          "scenario_id": "gen1_000036",
+          "battle_seed": "sodium,839d98a46ce75aecf0f1f96cd3739094",
+          "policy_seed": "1513555152",
+          "opponent_seed": "426836062"
+        }
+      },
+      "1:37": {
+        "teams": {
+          "sodium,2f80c7c54a4a81b404293f8a89154da9": "912a4f4de19b27c4cf96dbdb50d93036e0928352d545d06424b70feb3bef45f4",
+          "sodium,058399025fbd880b05f6551c1db02b29": "271dcb60ba1096f69b924b872b42672449f5cc560cfd440aee3f9d87a3456714"
+        },
+        "scenario": {
+          "scenario_id": "gen1_000037",
+          "battle_seed": "sodium,52d580202e7156ef0a33d02be72aa56f",
+          "policy_seed": "2857927598",
+          "opponent_seed": "1446816227"
+        }
+      },
+      "1:38": {
+        "teams": {
+          "sodium,40dd0e7d40b041309f766af84acc07ec": "983b334bc1235adf4b30238a2f261b71b359260b56ecf656c28b887d6ccb0654",
+          "sodium,5106e5b1a982b0b3009bf2258f709636": "ff49f20992c36523cdf1a81408626b657e5e0d9a8dc14dc6c67f207d6de4c265"
+        },
+        "scenario": {
+          "scenario_id": "gen1_000038",
+          "battle_seed": "sodium,c2aef1ee91f57746a8bfa848c7b97451",
+          "policy_seed": "3858427631",
+          "opponent_seed": "3965861825"
+        }
+      },
+      "1:39": {
+        "teams": {
+          "sodium,e9e00a27e8426e18ceb8c4fc790def3d": "6ccd4e4bd5ea729497fc0ee3f9354014731087be9951923d965aac17db085876",
+          "sodium,92086fce9a183cc6fc59843ae38c3d9f": "462450e98c9f0be103db63d1883e170de14d06958adc7e09ea38fb2c80d70790"
+        },
+        "scenario": {
+          "scenario_id": "gen1_000039",
+          "battle_seed": "sodium,7ccb2f54c8ba905d181450ab32c7f923",
+          "policy_seed": "2012625981",
+          "opponent_seed": "480383755"
+        }
+      },
+      "2:30": {
+        "teams": {
+          "sodium,959722c6d0c70d6335028aaeb027e52e": "ee1c4e8ad24f4890acce0ebb73bce4c14ff47a56bf32296d6200406900865edb",
+          "sodium,54c2fa6428ef14258b39fa3380c9b8ee": "3e8e210869c682a990f8cb3769d3bd5800c7909e445eb1d1846e1ffe3b78d110"
+        },
+        "scenario": {
+          "scenario_id": "gen2_000030",
+          "battle_seed": "sodium,d9b5720c6aa70bf6d91e5e978b6e3a14",
+          "policy_seed": "95104758",
+          "opponent_seed": "899302540"
+        }
+      },
+      "2:31": {
+        "teams": {
+          "sodium,2bb6ccc67cd7657c67c46eb4e2d77b8a": "cdd9fbd459285a0dbdc9d8c86ab8cc0f328bd081b8e04c785025adc914fe810b",
+          "sodium,150ff91b775f924a314173c7c9e68728": "12fd8b0c19f7c455b0d7762fec74f69fbde7d9aff5f4ae654d7bdd8410fa0656"
+        },
+        "scenario": {
+          "scenario_id": "gen2_000031",
+          "battle_seed": "sodium,85f1bf7467118085af2c205526609844",
+          "policy_seed": "534544482",
+          "opponent_seed": "3617166051"
+        }
+      },
+      "2:32": {
+        "teams": {
+          "sodium,d3e61281115b8ab8ad2ae8725aee3040": "13278606daa7b5c4614221502633230e959aed21c33531286413c8b318e434c2",
+          "sodium,b32329a483ea3ff3772ef7654521992c": "67032acd15376a5be6df0378e0db1f550c193b00b8327639d403c639bd15c945"
+        },
+        "scenario": {
+          "scenario_id": "gen2_000032",
+          "battle_seed": "sodium,962bca2ba3b8e59b2783f1308ea8d616",
+          "policy_seed": "3904726925",
+          "opponent_seed": "4208973134"
+        }
+      },
+      "2:33": {
+        "teams": {
+          "sodium,90b49b38a03ff9ddfd30ea9826f6f448": "dee2ba2ff8654c0e923c8539fe9545865d60ef0bba4ce2883dfe2fe264e45526",
+          "sodium,bb99d27e4461370954be929117ec9626": "2199a436648c49e9636490ceef4ef8ba235be67cb4c795473a64700b17123c14"
+        },
+        "scenario": {
+          "scenario_id": "gen2_000033",
+          "battle_seed": "sodium,edd95b81273fbb420933ae8316528975",
+          "policy_seed": "69036904",
+          "opponent_seed": "2962540127"
+        }
+      },
+      "2:34": {
+        "teams": {
+          "sodium,99888d8c5e75b65545793123a38906cd": "951044108c02032118d8a52da60ff801610e1127291d0a2ed6a36540d5199955",
+          "sodium,bb8b2cf12290822a9fdcd637fc8c98e8": "2bb9cb71ac4e338bd9a85208f9eac9a3b6e83553cd71a1367d5810f0390ef394"
+        },
+        "scenario": {
+          "scenario_id": "gen2_000034",
+          "battle_seed": "sodium,3bf315f67ef35d23b27f341e8a1307b7",
+          "policy_seed": "1263108964",
+          "opponent_seed": "682068141"
+        }
+      },
+      "2:35": {
+        "teams": {
+          "sodium,fe159f1932194166593e43e182c2b368": "1053e610715c965343c2e4ad3a305be0153a5266588dd51194829c41578c43b7",
+          "sodium,0ca98ffc7a72ee743c40464bdc0931ff": "9c5737a12fb0a5818534e3dd038dedcc845cc92c3679c10a314c02082213a171"
+        },
+        "scenario": {
+          "scenario_id": "gen2_000035",
+          "battle_seed": "sodium,4710957878a90828aa759cd58494db10",
+          "policy_seed": "879219794",
+          "opponent_seed": "2338444493"
+        }
+      },
+      "2:36": {
+        "teams": {
+          "sodium,03bfa1ed361d832376cfb652fd40dd86": "3067ae41e5ab0d1566b65d120f9f83720fcc36304156fe00aec75dded5015d4d",
+          "sodium,6aae72fd966515ff5483e7b595331513": "93893212634195296a02bcd91d1204e18fda5e085a71dfa59f282634a3dc14bb"
+        },
+        "scenario": {
+          "scenario_id": "gen2_000036",
+          "battle_seed": "sodium,efbe5a5151a3d0ebc6116b271a7708b1",
+          "policy_seed": "2579161496",
+          "opponent_seed": "4022887103"
+        }
+      },
+      "2:37": {
+        "teams": {
+          "sodium,ce0a97dcb03ca9cb74563927e02396fb": "6ab264e1d1795d6670d5d03a064515aa8749894cbbd6492f02aca45b61b2f070",
+          "sodium,1b82b6b3ed81848e6b7078ba4753746b": "165a27764e4ac932c450d4f9b0b50a289017aaf2c04626df5089be4fd3503ae8"
+        },
+        "scenario": {
+          "scenario_id": "gen2_000037",
+          "battle_seed": "sodium,f530d39ee24c66bc875ad762178ab9e3",
+          "policy_seed": "2224227370",
+          "opponent_seed": "2098630435"
+        }
+      },
+      "2:38": {
+        "teams": {
+          "sodium,7becdf79aa02fab7336bc0a3d5cbc909": "b52ee7c45e1e460b9b3646d6bd9b8d0945670fb234890855a62811698dd6b8dc",
+          "sodium,979ef58486b454f3536afa236c36f237": "e89bbb7e2ce186426e28730fae20e0dc96bbd68404fd83c7fd44d81d00f254d0"
+        },
+        "scenario": {
+          "scenario_id": "gen2_000038",
+          "battle_seed": "sodium,5a3d6a54589f64cbf1b86a1950a30eee",
+          "policy_seed": "754088881",
+          "opponent_seed": "3215734115"
+        }
+      },
+      "2:39": {
+        "teams": {
+          "sodium,15f3b0879367056c8f3ca690c65da264": "a3aa0a8df199b185ec4eb71e1aefbb4a8c64611f13ab3f372b885392cd838ebd",
+          "sodium,3046aa017401925b00c89d83bd571326": "22c0dc95a45ec4724a71f5935e81c3c64bf751db6b41570f794612c4a1b81b18"
+        },
+        "scenario": {
+          "scenario_id": "gen2_000039",
+          "battle_seed": "sodium,2dbdd56d58487b4d62d3038693bf41a9",
+          "policy_seed": "3709130270",
+          "opponent_seed": "548273433"
+        }
+      },
+      "3:30": {
+        "teams": {
+          "sodium,8582983b6b7e281c1480323a7c3f6790": "3ca0078a7d596165c46b4d8d7300d357550c05b802a7f9f870c082ec7bfe1ef2",
+          "sodium,fe7ece78fcdd36c2f335a36f6a0cdb41": "15df616277eeef9c04fc9c455e8a35cc4c4f8bf04a38897399764199313b0bd7"
+        },
+        "scenario": {
+          "scenario_id": "gen3_000030",
+          "battle_seed": "sodium,eaee18d2d78fe1b56c8bbbb30f592487",
+          "policy_seed": "685798198",
+          "opponent_seed": "956049402"
+        }
+      },
+      "3:31": {
+        "teams": {
+          "sodium,87c1a07e207a7eeeb0d5f3ec117eab99": "89b7c99f8e7d273423357285d765a54b0405b392f3537411a1c65e78ec0397ce",
+          "sodium,4fff2df449fe31113c6a928aed13a4f3": "abe6243a58f0cc6df347c05c3db79975a6633571589c3f2a573fab89c732b1d9"
+        },
+        "scenario": {
+          "scenario_id": "gen3_000031",
+          "battle_seed": "sodium,608293b8825e132b3452edd73a58989b",
+          "policy_seed": "1074383331",
+          "opponent_seed": "1746748572"
+        }
+      },
+      "3:32": {
+        "teams": {
+          "sodium,5501cdfc908bc99dce485b07e34f9442": "d48811a1da8005880246838bb2ae449266949b4ef2c9b9218a644f70b2016836",
+          "sodium,78cb6ca61cd017696e2603b7d1fd24a2": "bf63fe6837b485ea05838b55e5c312b5b5857701b8f72d9e4374ccb11f54d4b4"
+        },
+        "scenario": {
+          "scenario_id": "gen3_000032",
+          "battle_seed": "sodium,0dd827b4e6e9b32bbb202666f3ee3c92",
+          "policy_seed": "108533461",
+          "opponent_seed": "8573466"
+        }
+      },
+      "3:33": {
+        "teams": {
+          "sodium,8076fb509b0f1b747e9ca3c173d8a15c": "a160cbd7d8613c7735a6f65f001a05cf4480892397c51af50dcb1b1e1b2231c1",
+          "sodium,258c84d135a337af0ab4418cf25578ae": "55f82573e34acb629b6c55dce92c549098a162374b2d9d0a2f126d6cb0474c16"
+        },
+        "scenario": {
+          "scenario_id": "gen3_000033",
+          "battle_seed": "sodium,c3e007601d95fbb5849c9618c686018e",
+          "policy_seed": "2001597674",
+          "opponent_seed": "2365154216"
+        }
+      },
+      "3:34": {
+        "teams": {
+          "sodium,d54f030e4ce8f6a36527b91db23f9add": "f70a5d97fc180fe5ac70b5c5d476526e5607f469adab7ba861e5ed66e8a55dba",
+          "sodium,4c80994ba362e5a4791f752ba59d43e4": "a14d6b81fa12d7dcc5413b9e3921b4e016c5b8c86b14c6fbb112e3bf4c0ff2b4"
+        },
+        "scenario": {
+          "scenario_id": "gen3_000034",
+          "battle_seed": "sodium,ed1c4041c504c7991b911e69a2f2ebf4",
+          "policy_seed": "1599932396",
+          "opponent_seed": "81422921"
+        }
+      },
+      "3:35": {
+        "teams": {
+          "sodium,ac49d74a710dc0de9a872fd5f7204814": "61877680f56196e162c1b27b8d541962f115e577bb644819cf90d9bd619a33db",
+          "sodium,96d90b920f8bd7839e33eaacc52555f3": "84184ffc3d1914c3644e50431439736efa21caf92f76f092a6d76ed9b956cf19"
+        },
+        "scenario": {
+          "scenario_id": "gen3_000035",
+          "battle_seed": "sodium,dd530db30128e29fed43cf93d305ae4d",
+          "policy_seed": "1854434563",
+          "opponent_seed": "3108434530"
+        }
+      },
+      "3:36": {
+        "teams": {
+          "sodium,dc0cea42aac4f6bf86945e87da3a0113": "7049b87c980275288449319074ec028e5dc2d8a442ea77522c4f28184665814b",
+          "sodium,251bacb929318e65b625ec245d1f5dc7": "10e202884299fc95d8b3b303d0c00e3de4166cb2b1837bf89527f8799041de86"
+        },
+        "scenario": {
+          "scenario_id": "gen3_000036",
+          "battle_seed": "sodium,c8eeb198bc4d46dca4c2bbc731c108ae",
+          "policy_seed": "970893671",
+          "opponent_seed": "2784866460"
+        }
+      },
+      "3:37": {
+        "teams": {
+          "sodium,fba13e58c401f0d91b3de4decd7da9ae": "1e4faa991402736df5125fd0f0045b8e864db9295737cf7cddb813fa1ff098bf",
+          "sodium,35e09a217e489a2a641fd4791ddd70db": "e58c3f672cd96cc7317d785a5eb2697434d908d0c83c5b02e149bbaad60c9bbb"
+        },
+        "scenario": {
+          "scenario_id": "gen3_000037",
+          "battle_seed": "sodium,92907eafea45283973196975eaeb6d6c",
+          "policy_seed": "543670639",
+          "opponent_seed": "3691436286"
+        }
+      },
+      "3:38": {
+        "teams": {
+          "sodium,4243011690970eea5e9274cf9ae17f76": "8b3ea92754690a2ce2053452cdd76550f4805c3cc6f6bde969b187c78d37c2b0",
+          "sodium,10ed36682b1af4449b9c02d2cfac58c2": "3e13b2d31f558c452b108e17e12c1770aacb032d069263f0e751d1bf91e54cb3"
+        },
+        "scenario": {
+          "scenario_id": "gen3_000038",
+          "battle_seed": "sodium,e40e20949822ffb05f3b8b0bc1f61009",
+          "policy_seed": "3762951084",
+          "opponent_seed": "2720279728"
+        }
+      },
+      "3:39": {
+        "teams": {
+          "sodium,9759d21d037c95b5060a48e1a8c1eed7": "15b6c83f01aef81edcf009597e0914d184d446c34577e8752c2404b3c65b51d0",
+          "sodium,006df59dfdee97a209559cf3c9663f44": "7af06f4f73017cc5a21b1283fa8a13a7252bef3dffc688cb3d9144e0a4d9132e"
+        },
+        "scenario": {
+          "scenario_id": "gen3_000039",
+          "battle_seed": "sodium,db84c8edf21c96960be29667f9221130",
+          "policy_seed": "3109237064",
+          "opponent_seed": "2404699322"
+        }
+      },
+      "4:30": {
+        "teams": {
+          "sodium,aef1640ab4c2e107b0f4c8bd8be1a179": "4b80f8aac03a085d86a122349165cfb9a9bcc293b3554af2340be88319948c02",
+          "sodium,36e93d7f2bdb2eba817f92539f7ba9a4": "e41f3be4b1d74122d4ca039fb6b29a71e490c1aa255ea154fcc8b23367c0f805"
+        },
+        "scenario": {
+          "scenario_id": "gen4_000030",
+          "battle_seed": "sodium,d399ad23214b0fea3469a2364267a884",
+          "policy_seed": "569951497",
+          "opponent_seed": "1302248931"
+        }
+      },
+      "4:31": {
+        "teams": {
+          "sodium,36bb95ea798a25882db0d90ed800050e": "48a0e436e0bbd26c19978573fc63b67e2eb9a5d332d8cd9e445b9a2c9090b849",
+          "sodium,32aa77b0fe8b4c17791676690d35619f": "7c04deeb969c587fd1d96f3ddf2734d52c983253bf220631ec1771d43a9720c7"
+        },
+        "scenario": {
+          "scenario_id": "gen4_000031",
+          "battle_seed": "sodium,549eebf45467b489b0bc3d903ba7f2e5",
+          "policy_seed": "1332825969",
+          "opponent_seed": "3579741371"
+        }
+      },
+      "4:32": {
+        "teams": {
+          "sodium,87fdffe896df746f1d5d1f93e380f0b1": "714f4fb0b81a49877b6f3e1178f11b3a72567227ca6aecf079fbb36ea172d805",
+          "sodium,255f5da3db769c5ad58730f93480596f": "0f00d9a5e49416c245709019bbded0983f853ea05faafb3ae035292d1801c724"
+        },
+        "scenario": {
+          "scenario_id": "gen4_000032",
+          "battle_seed": "sodium,26d795d7f0c61e45ecca05d010df6693",
+          "policy_seed": "2074029650",
+          "opponent_seed": "3134779687"
+        }
+      },
+      "4:33": {
+        "teams": {
+          "sodium,e2af38b67593339a5bcccb69ccfc5aac": "09d80f614bc765ffcbf67ab027f554ba753201d671d1f52efafb4f71ce0a4b9d",
+          "sodium,fe1a11f15db2960d4ef313dcef569613": "4c84d3bade0df81fbb3adc722abd1d478400a5e625ee9c15cf6d604120203327"
+        },
+        "scenario": {
+          "scenario_id": "gen4_000033",
+          "battle_seed": "sodium,664c3310d7d0f7344e258c98e7dc9eeb",
+          "policy_seed": "3756668385",
+          "opponent_seed": "4176450580"
+        }
+      },
+      "4:34": {
+        "teams": {
+          "sodium,84730810c635e095b1b136b6994b0c82": "e1e9a078f0e72ec0265b113ee6706a96df15c75a9ddab231752450aef1c930dd",
+          "sodium,c8740e02bad89f8df9e25944f043c8fc": "62e058d4df9a79735d071c9fe74965cbdc5e5f4e0740261c30ac0cd89a9d14b5"
+        },
+        "scenario": {
+          "scenario_id": "gen4_000034",
+          "battle_seed": "sodium,56a561188e6324f9ad0ede9f2d7fac4c",
+          "policy_seed": "1545690961",
+          "opponent_seed": "4045475291"
+        }
+      },
+      "4:35": {
+        "teams": {
+          "sodium,27873eaa1b6e1e2308169ddaa6eeec3b": "eb2a95afe99f4bcf91c49bdd5ceda82c3c21d9b14c27343f7191ee6f25fb54dd",
+          "sodium,2b457b44bfa30835285a24482579c151": "569e54265b5745c67c9ffd86169b75d93bae0ef33e6cf046b154319773a49ad9"
+        },
+        "scenario": {
+          "scenario_id": "gen4_000035",
+          "battle_seed": "sodium,ae8e27e469d39df222511432cb022672",
+          "policy_seed": "503501229",
+          "opponent_seed": "2298321636"
+        }
+      },
+      "4:36": {
+        "teams": {
+          "sodium,4dbdf1a8b19ec100c7ff0081ec60712f": "ecd65a8db5ec790d9db7a8ac294fa7fd7df08dd4c514733e988cc47b6e53f694",
+          "sodium,7560383b9c89960687a76d62fe02202e": "e523c5c431aafcfea60ea34eb74616d5bc1f1db25c3cea78c9ab6b380f29d39c"
+        },
+        "scenario": {
+          "scenario_id": "gen4_000036",
+          "battle_seed": "sodium,feed7d903787b76882cf1c390313ec94",
+          "policy_seed": "1451480837",
+          "opponent_seed": "3045798051"
+        }
+      },
+      "4:37": {
+        "teams": {
+          "sodium,0cbfb5180c0c53563e565769aa1d468d": "392e1104e21e1d73bd5e37f82c13ee11676db716194b2581c1b958c66276607e",
+          "sodium,eba54e296996ef3021fef0ef060d3911": "8aec0c716f99015c4f967222baf60f4ad52cef16315b8a41111f798744922b12"
+        },
+        "scenario": {
+          "scenario_id": "gen4_000037",
+          "battle_seed": "sodium,6c15cce90f03748082721e720efff545",
+          "policy_seed": "4018776575",
+          "opponent_seed": "3734522872"
+        }
+      },
+      "4:38": {
+        "teams": {
+          "sodium,33a6f8d1e59969ac0bf1a4f67afa5c49": "43d1b53d197c90daa9011a27cdeff15093a1530b668fc1878b4754b8d902b268",
+          "sodium,ea6236eca2b419a265f81641739c334d": "374920513651078e2b4f2c41f24552470d78d1db65de0e84ed0d2aa145b24b85"
+        },
+        "scenario": {
+          "scenario_id": "gen4_000038",
+          "battle_seed": "sodium,09522399ef8fac51148db7c790ee75b7",
+          "policy_seed": "742964076",
+          "opponent_seed": "3972430875"
+        }
+      },
+      "4:39": {
+        "teams": {
+          "sodium,0fd1895756898dab490dfee11336c061": "b54fc6deee1285ee943621b05c568aecbc382dd9de44f6d917cd759f4ce31573",
+          "sodium,ac47de622f704a518fff9813082c4799": "14041f14096e1c2345c7f73ba03e08dc03784cf3799dd23b3dfbec211a421f98"
+        },
+        "scenario": {
+          "scenario_id": "gen4_000039",
+          "battle_seed": "sodium,f10a55354e8b7eb0434a22e7dfbead3f",
+          "policy_seed": "2717142108",
+          "opponent_seed": "3040019044"
+        }
+      },
+      "5:30": {
+        "teams": {
+          "sodium,a06298347ccb22aeb8f6eb5b68407f84": "d0b3095b6fca57beb2663061b2c62fc9ad59813c2f91375078bebffb623bb5a9",
+          "sodium,7d1b395a0d8324e14ec7c33f6a6bbbe8": "651172eaf0364b288ac6577996e2f338d5cb32ec29c5b897735df591bd67ca15"
+        },
+        "scenario": {
+          "scenario_id": "gen5_000030",
+          "battle_seed": "sodium,3978a38bddbbaff09fc2198d1fd3499b",
+          "policy_seed": "2317060720",
+          "opponent_seed": "460199806"
+        }
+      },
+      "5:31": {
+        "teams": {
+          "sodium,81aab5707c6592f75c0789551e4f1d60": "7171c4ba102f2281fc38f7bd2d239843ccc7ad4a4db12d805eceaa4a8d39760d",
+          "sodium,6a70c140e50acd893d627569b9167cfa": "5932483c6431ef115017041c2de52d1e702ee61d186cc0ca1460d868a1fb4fb3"
+        },
+        "scenario": {
+          "scenario_id": "gen5_000031",
+          "battle_seed": "sodium,2f5dd02fe4ce8cf7f3fbfc0e507e4230",
+          "policy_seed": "2494885508",
+          "opponent_seed": "565431500"
+        }
+      },
+      "5:32": {
+        "teams": {
+          "sodium,a502b77ba7bf017b1a5d994dc10ece8c": "b79d439421fb787037955db8f9368887a28faaa18ca5c24f7fac0183b4f46123",
+          "sodium,74f1d426003dc6e62c3e909e8ddeaf6a": "7ffe38b000e04789992333d6177f2bddb0d45a316b6c61819abae19fa16d6ba5"
+        },
+        "scenario": {
+          "scenario_id": "gen5_000032",
+          "battle_seed": "sodium,6d705bc14076d766dbb6df4d47d52061",
+          "policy_seed": "1117557971",
+          "opponent_seed": "3181014360"
+        }
+      },
+      "5:33": {
+        "teams": {
+          "sodium,12a9410dff4386f009f367fb68adc73a": "f558e99d287faacdd3eb29703f9f4034bbf7d8930206a75cc3bb23a429070c00",
+          "sodium,c47b090facf2ead5db48d4c5f78fb9a1": "93cdceb7f705b96604df8a406d859b0d092a37d99e22fee7c3d7c9407350f719"
+        },
+        "scenario": {
+          "scenario_id": "gen5_000033",
+          "battle_seed": "sodium,4f8bf27decd0ed6c3c424b903203ba86",
+          "policy_seed": "1014847522",
+          "opponent_seed": "1333881896"
+        }
+      },
+      "5:34": {
+        "teams": {
+          "sodium,c5e4d1cc9448631091c7b524593cc8b1": "a4fee465e95d3ba09dda10d39273f53b27975f1f29d53644c89e2cdbc628cb53",
+          "sodium,37255b31c27240542bcd9c5e4147ee2d": "f1426b269e5d0285a2a1fc0b0766c1dbf205b772ee37b305e9e2991a02cdfdda"
+        },
+        "scenario": {
+          "scenario_id": "gen5_000034",
+          "battle_seed": "sodium,ae99bf0901822741357eb77e48581679",
+          "policy_seed": "1215337049",
+          "opponent_seed": "1734133680"
+        }
+      },
+      "5:35": {
+        "teams": {
+          "sodium,61938ed1a4e60bd9e9186cc57205615e": "33a8d8a86a12927ea5f210347349c9129b8c6359428dcf177defcab43a987fc8",
+          "sodium,369212f5ec569a42779e9f71530c486e": "0104a4939e3fe48c909ddb5de36a577720a9b9abc9fe099103d33ef0ca0497ed"
+        },
+        "scenario": {
+          "scenario_id": "gen5_000035",
+          "battle_seed": "sodium,01abfdf78688fbe2930b7f041f7766e1",
+          "policy_seed": "262216205",
+          "opponent_seed": "4282937533"
+        }
+      },
+      "5:36": {
+        "teams": {
+          "sodium,6e83601449ff646169b0a77dd48ceb87": "48f452fc53f45ba4abf66097250d1d632440dda1a139a1498b4858d97cc8c9b0",
+          "sodium,a431f09ca659b0a7105e67d54208f6e0": "b426afc94bdcc8e1641c2e35cb4f364be778bd881f38592af9b64c2d2bc50492"
+        },
+        "scenario": {
+          "scenario_id": "gen5_000036",
+          "battle_seed": "sodium,5f89107d7709247bdedb67414ca08e9b",
+          "policy_seed": "1424578711",
+          "opponent_seed": "4031096476"
+        }
+      },
+      "5:37": {
+        "teams": {
+          "sodium,fa697cf2515507ef7970d616ccff97c3": "f5daa0738b1b61a90b614e15ed9f1cdfe98fd32eacb2c76d023e0ad3e8f4f5b7",
+          "sodium,542466ef88ebb3b4be037cd8434a52e9": "8804594cc12ae2a925efb72dffb77ed00eefabf1fe64a7bb61ba45bd274920c0"
+        },
+        "scenario": {
+          "scenario_id": "gen5_000037",
+          "battle_seed": "sodium,ca9e61fcb7bb304eb9aee16511f43ba5",
+          "policy_seed": "3861960733",
+          "opponent_seed": "263048757"
+        }
+      },
+      "5:38": {
+        "teams": {
+          "sodium,9ed140abc43e9a40ab45e937b56925cc": "6b9fb47af1cb623199b360e49f242e0f2d94359ff4bc9566dd527f3c7e638041",
+          "sodium,3605c7084f9a44d4cc1e5f228836df1a": "2825dee1262c4a4ab3dc50fdca28d402a06ac6fa705f59aa4dc90ca21bb1be04"
+        },
+        "scenario": {
+          "scenario_id": "gen5_000038",
+          "battle_seed": "sodium,9513ec5ea42e0b1e5a1e928980f864a1",
+          "policy_seed": "1555689293",
+          "opponent_seed": "3852318618"
+        }
+      },
+      "5:39": {
+        "teams": {
+          "sodium,94785c9f24c6b6cfa525fab298c6e698": "e596bdcd13370411b65d7fc6a58b1f2afe1ed2b446fbbe493dd8955fde775f8c",
+          "sodium,1af81fbd57423c40cb1d7fe47c3d4411": "371b8d7c78201ad3c8cba292606db4bb603ae8f6351fd015d28a9bc8b2209bb7"
+        },
+        "scenario": {
+          "scenario_id": "gen5_000039",
+          "battle_seed": "sodium,be7ddf0199e46d32dc8de0a1b3a6f938",
+          "policy_seed": "844719234",
+          "opponent_seed": "318418918"
+        }
+      },
+      "6:30": {
+        "teams": {
+          "sodium,12598d222a13c340d6490e30720e4ba1": "71ee2cfbde4609bba7930e077f73d6ded4a7416ac943cf7d48d5886624b9c5d2",
+          "sodium,6b8245a84194e95332bbc932c91bbfe2": "cfa3d49a59b24f67070bd49f671f85e9e536d073677fcebcc75c667016b6a856"
+        },
+        "scenario": {
+          "scenario_id": "gen6_000030",
+          "battle_seed": "sodium,cbebff9cde9a92b9e23da7a68333b8e2",
+          "policy_seed": "2717335972",
+          "opponent_seed": "4148392967"
+        }
+      },
+      "6:31": {
+        "teams": {
+          "sodium,b07bfaa142934056d2f8546e7dbafc3e": "d81f8d03b2bf7082cd553d22be303cea83016292b18a63a4ecd47cd2fb04eeec",
+          "sodium,e072bff0bd1f33ba84f9e9e80221c1af": "83525a8f0d315040f50f24b8ce6f12774d2fda86fe886b2e76ab5fd514f09fb8"
+        },
+        "scenario": {
+          "scenario_id": "gen6_000031",
+          "battle_seed": "sodium,022501ea783330f426fc1ad66e255549",
+          "policy_seed": "2014138992",
+          "opponent_seed": "203875434"
+        }
+      },
+      "6:32": {
+        "teams": {
+          "sodium,7b9c00243c0220b75d0d50fd4ad91c83": "b25a2721aaa65d97eb19d8a241e5cf2e4be65f4c62ccdb15f95d3bd71f6ae42e",
+          "sodium,1c294d46f24dded1606563d74c061fa0": "395f078fbd14d67e7c28990e91bfe955f35882001248dc95c8d940bdd417d021"
+        },
+        "scenario": {
+          "scenario_id": "gen6_000032",
+          "battle_seed": "sodium,5fc89a8a0a82fdd292343a681178202c",
+          "policy_seed": "726835173",
+          "opponent_seed": "4034580956"
+        }
+      },
+      "6:33": {
+        "teams": {
+          "sodium,774c1e70689b860e8c43649fc2bd1967": "5c7aebfd36323ae2b436e935b0f582efac16ad32cea99b40ecc5ba5f48cf7bb3",
+          "sodium,cf34a1ff9189edd8001fc9025b4be45a": "e9c02b6ff1002cc41c3660ebc321a69164f1bbec3ec8a537d2a6fa1c6e0778e8"
+        },
+        "scenario": {
+          "scenario_id": "gen6_000033",
+          "battle_seed": "sodium,dd8d304e4c24ab662cbbce44f121b752",
+          "policy_seed": "1497058823",
+          "opponent_seed": "2569157065"
+        }
+      },
+      "6:34": {
+        "teams": {
+          "sodium,410c5139526592291ebec83d9ccae598": "f00c8b8d5ca584d8a4edbafa7e4edd2c55fd9bc6ead243d786d4bae7d5a4361e",
+          "sodium,a74e2978e1d6a10737754e2f5ec980c9": "99a3759d858a3373edbebfba58f82614d50c00d746c0d8ae8dac729342a37206"
+        },
+        "scenario": {
+          "scenario_id": "gen6_000034",
+          "battle_seed": "sodium,2463b6e2f650a9b3d021299d085524de",
+          "policy_seed": "2294570438",
+          "opponent_seed": "3409799220"
+        }
+      },
+      "6:35": {
+        "teams": {
+          "sodium,0b0fa8d5c8c6745ebc312bc9b0147ab6": "e554f63c39dd40cc2fc77150c0449a851a140418d45c20d1beaefda77f63fd55",
+          "sodium,b04d1052df1e4b5f3b1ff127fd3e7c37": "d4ec9d011876078edc3125404fe6d93409be49a8b63fd5311d9d669bb1172296"
+        },
+        "scenario": {
+          "scenario_id": "gen6_000035",
+          "battle_seed": "sodium,41cd0b4d634cd91bcb93663a5939be9e",
+          "policy_seed": "2206166020",
+          "opponent_seed": "1175385949"
+        }
+      },
+      "6:36": {
+        "teams": {
+          "sodium,2f9970c143206bcf6e7039820c19f2b7": "8a8628ce8c6bd10214d44584cfa5684bfdb513ad4daad47b63191b6019c10490",
+          "sodium,c3f1942d8b2e269c7f92da822813ff46": "bc51ef39a8b26bc84e563e130247c93caf790888de570f9ef9fb7975969ea006"
+        },
+        "scenario": {
+          "scenario_id": "gen6_000036",
+          "battle_seed": "sodium,a1b822b2620d54352aa357c646176648",
+          "policy_seed": "1736994426",
+          "opponent_seed": "3533400463"
+        }
+      },
+      "6:37": {
+        "teams": {
+          "sodium,53bfaec6d77690251e1057c096652f6e": "3acd56e6d75d1d58aefdd3d2e3e19d263d754a5030e28faa37fca7ddba19232f",
+          "sodium,1962c584f8e9dfd2384a9df2b2826ed4": "a3eadf683bad8acc316da4d9ead363e1a493724bb46a7db83a9e7913cd1c3f67"
+        },
+        "scenario": {
+          "scenario_id": "gen6_000037",
+          "battle_seed": "sodium,6b4c90ca9e20c2216608074407809b00",
+          "policy_seed": "2447558443",
+          "opponent_seed": "204153101"
+        }
+      },
+      "6:38": {
+        "teams": {
+          "sodium,654b1fea63a011632809bcf9b8469fc6": "dcb8911c04b968ca0b1adbba4264d6fa0c334a1ae4b614073224a55771b8c045",
+          "sodium,6e1a6efccb2cf4a11afc9e7c6b9251c5": "d98026c4c79c227e30cdf07e5f0324c009f5b9079851a3cba9ec9f289f57001d"
+        },
+        "scenario": {
+          "scenario_id": "gen6_000038",
+          "battle_seed": "sodium,31aef23341988188aa87e19bbd178440",
+          "policy_seed": "1226333752",
+          "opponent_seed": "1713662226"
+        }
+      },
+      "6:39": {
+        "teams": {
+          "sodium,9c2454c78991b0f6b0f6092ac51cd64d": "659c56ff75e9514b7c286f9598c87963d79c8cd4cfec7def5075d81269c9ef7d",
+          "sodium,99d486036147afaecfa9d9e7ff422c89": "f9b9d71d5fa17c225db761a0995669c0a46c7531ad346d60a181849745d48950"
+        },
+        "scenario": {
+          "scenario_id": "gen6_000039",
+          "battle_seed": "sodium,eafa033cafc6a9900a8890fdd4000fab",
+          "policy_seed": "901712399",
+          "opponent_seed": "1582629723"
+        }
+      },
+      "7:30": {
+        "teams": {
+          "sodium,fad3b7ebf81e35c89301199824baf819": "24b274920cdc2246c7e739fee99495c579d8028f04530b09e6885f4978a3dc94",
+          "sodium,0e90c1e61af1f60a9e5964c7c06631a4": "da4534300e0c548f3d647446c2706e56fce8d350c1bfdc9ed45f489d241b99b3"
+        },
+        "scenario": {
+          "scenario_id": "gen7_000030",
+          "battle_seed": "sodium,e5eb4a93dc9d9b9c4cda3280362a1b0a",
+          "policy_seed": "1880236433",
+          "opponent_seed": "1956462648"
+        }
+      },
+      "7:31": {
+        "teams": {
+          "sodium,c0a7ecfadb17717d8d25242d984ef581": "c4dbdf14f3009242e26a5bdaf00538a5292f541f95d483cd05c77ac6dc89cf11",
+          "sodium,d94850efbcfa39c226a2e87e0659d317": "0971814b69a6af0d33e6b420d2c9a047840a7381afec23ef837fe81939eb8036"
+        },
+        "scenario": {
+          "scenario_id": "gen7_000031",
+          "battle_seed": "sodium,f58677866598cbb40392e64416bc73f1",
+          "policy_seed": "3781396075",
+          "opponent_seed": "4126783964"
+        }
+      },
+      "7:32": {
+        "teams": {
+          "sodium,38a309757501fa26e87925b90b15d8fd": "e43990956ff284a4ee8a9ba871be4517b231d20d6be46de88cda0e5702eaaa2a",
+          "sodium,003c93aeb01ec1be6b8f740cd0ddd813": "ecef4eee5fa1dfcd8ef6a2b909f9d72fb6fec6fbe419c86af39c12750fa29ab7"
+        },
+        "scenario": {
+          "scenario_id": "gen7_000032",
+          "battle_seed": "sodium,16cdf2f4233cc3ecf382ac29f4d63950",
+          "policy_seed": "185170002",
+          "opponent_seed": "3662149705"
+        }
+      },
+      "7:33": {
+        "teams": {
+          "sodium,1ac71b7a498e02972bace7991a8ec724": "481d3682da861fbad9e6a7a7e28fbdec10d8e58c2410dcc5f9815c417f0c05a7",
+          "sodium,998b0357da28d3578431f8eeead3915d": "2eed8ff7319a9f5a30052391fa7ef50704e1289e8fd3e9f25bffa979ae97fd1d"
+        },
+        "scenario": {
+          "scenario_id": "gen7_000033",
+          "battle_seed": "sodium,b467f6ab7beef9463dd32f9962824a91",
+          "policy_seed": "263570252",
+          "opponent_seed": "2559889294"
+        }
+      },
+      "7:34": {
+        "teams": {
+          "sodium,2d691ce90b462649a7f977295fa63abc": "dd4c07ed7e188c0e63a5a9531d8e2ea5fec5e3ba0d587fd74a676cc07c07891c",
+          "sodium,87c519aa01334b214d10ec4a66be01c5": "f072610575a35b578f9d73e4c9a5b862f95ab545c5e52d350e5c83f038f58b95"
+        },
+        "scenario": {
+          "scenario_id": "gen7_000034",
+          "battle_seed": "sodium,cf5b9952d00c0cc645a0883480f3b291",
+          "policy_seed": "2652257340",
+          "opponent_seed": "1583204639"
+        }
+      },
+      "7:35": {
+        "teams": {
+          "sodium,e6098e5ae5a3ebd2f00fee45028b82e2": "e97346ff7be9f751443ab28ac048b19fd02f25e1ccec8ec7341b0bac5c53f695",
+          "sodium,b44e80ff2fb2a1d944d4e660cc131b89": "a9f693a1de1cfebd404fb5a017197bc3d8662c35d0e4d7901928cb739cbbabcf"
+        },
+        "scenario": {
+          "scenario_id": "gen7_000035",
+          "battle_seed": "sodium,a84d9405ce49bfba52dd97ddec4a3d6e",
+          "policy_seed": "2938218270",
+          "opponent_seed": "137444144"
+        }
+      },
+      "7:36": {
+        "teams": {
+          "sodium,524d7c2712229fb8daabbaff9b2245c3": "9269cbfbc0a9565d09d66d79897d0f84ac70b625d123c8afe1533e919cb67aae",
+          "sodium,dd18e9161974189af163238151765210": "5c717a46bcba2d247480ccab5075e7a5f3a4085558fd50b602e71e81b02b1f91"
+        },
+        "scenario": {
+          "scenario_id": "gen7_000036",
+          "battle_seed": "sodium,9a4318399b073775d55dad4e17672526",
+          "policy_seed": "1333847308",
+          "opponent_seed": "4173925807"
+        }
+      },
+      "7:37": {
+        "teams": {
+          "sodium,8023dff6775b432717d597331ee7a5d1": "71b7fc0e607b5bddd98fd3cd84e051c0a77d4dd1f37e0510ecb9b1eed9d6f6b6",
+          "sodium,198226d44e6e7a1f5c0f459f9a3e3647": "319403d0ba712aeffa267eab57393ff39c075ba1a0af9272f7dc430efc43b787"
+        },
+        "scenario": {
+          "scenario_id": "gen7_000037",
+          "battle_seed": "sodium,9551b02dfa7b24e192b981f82336ce8e",
+          "policy_seed": "2076790064",
+          "opponent_seed": "557129720"
+        }
+      },
+      "7:38": {
+        "teams": {
+          "sodium,cb1539e4e04dcdfcfc37bfd09d529169": "14c6cd05c11b7c856f813faa47327e24a1bf4cd381b15ad745834b929bf96a2a",
+          "sodium,2d567754eb0a195207405a1a4e257d2e": "7e7856732b0effb3deeb2bd44a7eb230e79ab2b7e5e31058b4b27d6fe196d17e"
+        },
+        "scenario": {
+          "scenario_id": "gen7_000038",
+          "battle_seed": "sodium,b48d2e9bdf19f5603ab6ddd19e39ef11",
+          "policy_seed": "2626690549",
+          "opponent_seed": "93666077"
+        }
+      },
+      "7:39": {
+        "teams": {
+          "sodium,2f6dd5ecca5f01cd1456f5323f75af60": "73f59869614ec5177e58a1204e357efd230f11f1d5eef8aa994b00ecca7529d7",
+          "sodium,0b68615f1854df81c120734079dd252a": "c69eab49737c5cd0cf5e5144ae6d324500f3d7ebe20885f057f03f08b4e3911c"
+        },
+        "scenario": {
+          "scenario_id": "gen7_000039",
+          "battle_seed": "sodium,15f808e27bce99e7003db5e2582b0d8b",
+          "policy_seed": "410287454",
+          "opponent_seed": "4070081504"
+        }
+      },
+      "8:30": {
+        "teams": {
+          "sodium,31b7cafaf09f749c02ceb29fc4a6d7c5": "d18f09d3654705282e1ececfc798710c09d509e4bf6ac3f95d4b3758b85c6833",
+          "sodium,97f0253920a3c5cfddad931453a81f81": "776845fe4041667d7ea678b50b7f11b3923773c58aa7477d76648c7477d88a31"
+        },
+        "scenario": {
+          "scenario_id": "gen8_000030",
+          "battle_seed": "sodium,42ec1b7111b3d8719c326382f12e938e",
+          "policy_seed": "494990460",
+          "opponent_seed": "2050024"
+        }
+      },
+      "8:31": {
+        "teams": {
+          "sodium,e95512e1a8b522b13cc77b5fc98d799d": "700a0698d6b2317a09925b29bbd930b7ee8705165f11bda16fa59dc9a1257d59",
+          "sodium,8c4185ae746b31a5fd9bf2ca2d56343a": "db21ef5d4dc0ecc114fc03a8a0df4a2315371329903869f68d4272b8a1655393"
+        },
+        "scenario": {
+          "scenario_id": "gen8_000031",
+          "battle_seed": "sodium,5b6f80dff2b42cc7216565af928e35c9",
+          "policy_seed": "2506268823",
+          "opponent_seed": "1729488090"
+        }
+      },
+      "8:32": {
+        "teams": {
+          "sodium,dfb8bbd22c6ec7d4f42cda05039f6c6a": "f2e37f483149eb13dde126dc7d11e17c579be395c3b695d76d4913632b33e8b8",
+          "sodium,59f05c7f2a82558e07eb859a7ae80362": "04e82c3f64930c7fe9833904778fe74e9a0f85cd6f78947c7967bc1fa69bb8a2"
+        },
+        "scenario": {
+          "scenario_id": "gen8_000032",
+          "battle_seed": "sodium,56e77b16e81c9dc53336cacc1d9eaf6b",
+          "policy_seed": "3727319241",
+          "opponent_seed": "45550317"
+        }
+      },
+      "8:33": {
+        "teams": {
+          "sodium,d5832215e3e531a12f6e46cc331f6933": "85c0d49536b2d572be03f0147f3f9d53be1420c14ff3ba49ea5e62f46c803f77",
+          "sodium,07fa6322fd2c0735988dcd6e5ca3e821": "4696a05536935f206ad1f10e6f92cd436cfa5b37b133d8fecd3d0f2f558b928e"
+        },
+        "scenario": {
+          "scenario_id": "gen8_000033",
+          "battle_seed": "sodium,c496eec555676eeb3fddec80f80b77a3",
+          "policy_seed": "1546073057",
+          "opponent_seed": "3934864489"
+        }
+      },
+      "8:34": {
+        "teams": {
+          "sodium,9c6af273b23c0f77d1d6b6e54a01a043": "f149f33e90f777b6ad275ecccf3b6af4552f29c7bc860a5a28e39fa115fc8aa0",
+          "sodium,00c8ad1dd42f89fcb94eb1bc647e0dd5": "04e3b9564a993d785dc34b68290db066e259411a95af8d9c611bf7dc9a1bcfb1"
+        },
+        "scenario": {
+          "scenario_id": "gen8_000034",
+          "battle_seed": "sodium,0a10d76c7cbe795daf49eafd8822ada7",
+          "policy_seed": "4230161702",
+          "opponent_seed": "1268458533"
+        }
+      },
+      "8:35": {
+        "teams": {
+          "sodium,d797a5a87e111a69a834303b020c5f2d": "19c258bbdbc53d701c8804507b46ae8a80be57c76fbad529f547da1e1573fdee",
+          "sodium,d09513dee8511e0e6af6b887037f7943": "ab1d1274a29b1f1bc67755ef34e0a75fc0d15a77ea8d4310bc897c7b2d802360"
+        },
+        "scenario": {
+          "scenario_id": "gen8_000035",
+          "battle_seed": "sodium,7edacdade93b1cc6bd25ea80686781f1",
+          "policy_seed": "830497213",
+          "opponent_seed": "4254057492"
+        }
+      },
+      "8:36": {
+        "teams": {
+          "sodium,b67c737aa1ec1921679119fce62fb3e4": "a62a0d0eb5f46ede3bef950957bf96c186711c859282b2d069a0f3dda3485acd",
+          "sodium,172f612e3bbfe06eb02e34a5e1b25785": "342e0c06916c3b55ad3be96a265cc9df3a2af49e1f36e2919026d70c4c01bbd4"
+        },
+        "scenario": {
+          "scenario_id": "gen8_000036",
+          "battle_seed": "sodium,cb0bdaaf25cf4cf996e94d662885fc5b",
+          "policy_seed": "2036495059",
+          "opponent_seed": "147759282"
+        }
+      },
+      "8:37": {
+        "teams": {
+          "sodium,db38c5a98eb214d58bb50e2e0e9d5e19": "a1c56db705af48e426855cba8482ac7c0822c0c37e660176b0da2b45c59217a7",
+          "sodium,c7b65f84ee33763b599a6d3797cf896f": "52a25276a5f9a5fe69c93fffdd187cefa2996955821e50b1955ccc6f0af0216a"
+        },
+        "scenario": {
+          "scenario_id": "gen8_000037",
+          "battle_seed": "sodium,ebe3314553f955818fe98c0825d0f092",
+          "policy_seed": "2789685712",
+          "opponent_seed": "2721751657"
+        }
+      },
+      "8:38": {
+        "teams": {
+          "sodium,868b3b9ffc636bd43e443531a4d1f0a3": "5965c887e27bc3e7a94be5e7eed9e6f34e9afab1bc6cb58bd4daf6ab7e5c7bbe",
+          "sodium,5ba4a73b46be632a546512b2499b780d": "cfb2ae214ecc40fe2fdc66fda01b502a33d5665dbace8c4c0557b7340ba287eb"
+        },
+        "scenario": {
+          "scenario_id": "gen8_000038",
+          "battle_seed": "sodium,199fd47b5837e542d1aace244b3329a6",
+          "policy_seed": "3549583758",
+          "opponent_seed": "3898201786"
+        }
+      },
+      "8:39": {
+        "teams": {
+          "sodium,e1c34ac203e7f77c2d985277b89254bf": "0e87e7b92d25543cd0121c92f03851ebe54d09325f96bd2e359cd89749612f0d",
+          "sodium,4c46ae98bd9782533d3d55abac26a0d0": "e4cd482efa362d468f09c1aed8f7fbd37f416e1ff949d4042f2a8d15e8bd4ef3"
+        },
+        "scenario": {
+          "scenario_id": "gen8_000039",
+          "battle_seed": "sodium,d29313cabe372a34d40994c11eba25e9",
+          "policy_seed": "2650367686",
+          "opponent_seed": "3621858260"
+        }
+      },
+      "9:30": {
+        "teams": {
+          "sodium,0d86f5a4d2a663cd96e302434b798685": "9a94b6df53c0d35e0443f3a1b4565c280611100b663cecac5dc4d38a95c08272",
+          "sodium,0cb849338e5680905e637eaa73f1d258": "8981cacb6682923a56822f790e4fb150a3f1b2b1b4badac97ad26da7758c2677"
+        },
+        "scenario": {
+          "scenario_id": "gen9_000030",
+          "battle_seed": "sodium,26e3a95eedc47b5b92e3b26e94aacc0d",
+          "policy_seed": "2112917408",
+          "opponent_seed": "2259944596"
+        }
+      },
+      "9:31": {
+        "teams": {
+          "sodium,310614d786225b1977781774d961eec1": "61a7be26b7624d09c4ca8381ac035ac9f52d7e319b350801b70f39f36653efa4",
+          "sodium,851dc07bda61a8c9a100b22507fad4fb": "e7c176ea0a6f029f998311c3afd7126dc64647a0e25662861a24a8de17dcbd9a"
+        },
+        "scenario": {
+          "scenario_id": "gen9_000031",
+          "battle_seed": "sodium,40dc45669e37b41ecd373bb03261351b",
+          "policy_seed": "1160207879",
+          "opponent_seed": "896702241"
+        }
+      },
+      "9:32": {
+        "teams": {
+          "sodium,47dbb2fdada68d41dede330d483a9f30": "fc72136504424a4c6ad07eb088742ab944a3471d7d8606f47c20703ac408d095",
+          "sodium,bd06647a89efa5691508e8b1c351afef": "f13bb8bebbc649c760c274d46ba5a7d2fbbde020c725617f2af8567592b74103"
+        },
+        "scenario": {
+          "scenario_id": "gen9_000032",
+          "battle_seed": "sodium,d7f15b8503e9c874a5f4468aee3a54bc",
+          "policy_seed": "3684307389",
+          "opponent_seed": "1597958037"
+        }
+      },
+      "9:33": {
+        "teams": {
+          "sodium,f02c0e2a4db9e43bb881fe2ef41c08c3": "372f49d734929489636c444553377cd2860aa1b6fb1ed3efb22f13a8a5d3f72c",
+          "sodium,13658a91f42511cfddf09d6f6303520e": "e02bdbd43ad6730d5b4a16d10cf3a263dc4b036ac6680db9fa0d291339513113"
+        },
+        "scenario": {
+          "scenario_id": "gen9_000033",
+          "battle_seed": "sodium,3eff3d8433f8508ee0894b9370d953c0",
+          "policy_seed": "3305181936",
+          "opponent_seed": "3043463075"
+        }
+      },
+      "9:34": {
+        "teams": {
+          "sodium,c5a6fb09d389020c75ce71f66e3b8df2": "cf5894ecb860334b07d9ed05b11070e02e1e11422adaeb6723545d8895d61231",
+          "sodium,32f055c83dc009c36fd7bbe0de59dcf6": "09a39be5c1f51ed6e387ab76d34e93c5cb762ed88e04b58dbf6e3ffbdd21007a"
+        },
+        "scenario": {
+          "scenario_id": "gen9_000034",
+          "battle_seed": "sodium,8c332c9d85c5ced8f80ab98c8fb31131",
+          "policy_seed": "1318624599",
+          "opponent_seed": "359765763"
+        }
+      },
+      "9:35": {
+        "teams": {
+          "sodium,3b4e85a132cb4e98b587f92ccbe37d76": "846c1ae68eb35a1f459c835b1cf6e0c91ed73f72ca81cbe1b8e8e1a72f2f0e70",
+          "sodium,511984132d10709980c05fc84805493a": "da082b1e8290a40d091db523877cdba7fc2c1390764bae087015f5b86f2490dc"
+        },
+        "scenario": {
+          "scenario_id": "gen9_000035",
+          "battle_seed": "sodium,4a9954187f9000ca3785a36dc5fd55ef",
+          "policy_seed": "2860216779",
+          "opponent_seed": "3195949140"
+        }
+      },
+      "9:36": {
+        "teams": {
+          "sodium,6d465a6eaf077229514ed862e26e2ce4": "8264178479223e17623f43674454a1e7ca89a80cfb1a49901e7b236f16d64b10",
+          "sodium,8d99c9751763bc2799bedb492d48e136": "e6305b532b191b21d08faa9ee99d729c59d55e9110a3da5c672d0b1d140575c5"
+        },
+        "scenario": {
+          "scenario_id": "gen9_000036",
+          "battle_seed": "sodium,13b9a14ffd986a14fa1995ad11172a2e",
+          "policy_seed": "1085138646",
+          "opponent_seed": "3154624562"
+        }
+      },
+      "9:37": {
+        "teams": {
+          "sodium,d4059a6de321f9ae7f25301dfb9d782f": "91fe31bda4217f3e9f302e2010c3fad1a5df8178ebe09130238c7847fbae914c",
+          "sodium,2dfafd83ade01c7e5a2924880d829a02": "1ca211fe7f9fc919ff94d3aee3b39123b14d9541e4586fc624246aa5803b652d"
+        },
+        "scenario": {
+          "scenario_id": "gen9_000037",
+          "battle_seed": "sodium,3dd3d2d983238e29539c1a5a9d10d1d3",
+          "policy_seed": "3931670367",
+          "opponent_seed": "4253047466"
+        }
+      },
+      "9:38": {
+        "teams": {
+          "sodium,6070a259fd70c1b55c84a99c8ec8654d": "a11f570caf70e0580552c7cc56081d4d65eff9f3fe880add1ec07d56a498bda0",
+          "sodium,1660d7c0f307bb6926c40d2d4bcd61ea": "0f091b9ab1e3d4688e2fa66bd7f62451946fe17cc125b85579d75bcfc7dca861"
+        },
+        "scenario": {
+          "scenario_id": "gen9_000038",
+          "battle_seed": "sodium,0190fe4987455d4febd07c6e4032b5e5",
+          "policy_seed": "2561988251",
+          "opponent_seed": "3641633084"
+        }
+      },
+      "9:39": {
+        "teams": {
+          "sodium,c3ba4c07116d2b8e7987eedf9e632337": "15917ad6cd47fae33fa7c599654f0e6ad388e4ebacffd17106ba0a6c5fee5950",
+          "sodium,aab7f74ce6e9659ae473eae88d2e6011": "c3e4438de2ed0bc94df4e5d341425d641a006158de134632d6fffd47918f123f"
+        },
+        "scenario": {
+          "scenario_id": "gen9_000039",
+          "battle_seed": "sodium,56f6e6cfb610a27cb7254b11d2c23098",
+          "policy_seed": "2169809182",
+          "opponent_seed": "3743252046"
+        }
+      }
+    }
+  }
+}
